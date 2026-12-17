@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kotoba</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="app">
+    <nav class="roster" id="roster" aria-label="Choose who to talk to"></nav>
+
+    <main class="chat">
+      <header class="chat-head">
+        <div class="glyph" id="headGlyph" aria-hidden="true"></div>
+        <div class="who">
+          <h1 id="headName">Kotoba</h1>
+          <p id="headTag"></p>
+        </div>
+        <button class="ghost" id="clearBtn" type="button">Clear chat</button>
+      </header>
+
+      <ol class="log" id="log" aria-live="polite"></ol>
+
+      <form class="composer" id="composer">
+        <input id="input" type="text" maxlength="500" autocomplete="off" placeholder="Write a message" aria-label="Message">
+        <button type="submit" id="sendBtn">Send</button>
+      </form>
+    </main>
+  </div>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
