@@ -1,4 +1,5 @@
 """Kotoba: a small Flask chat app with scripted (JSON) characters and SQLite history."""
+
 import json
 import os
 import random
@@ -22,6 +23,7 @@ NAME_RE = re.compile(r"\b(?:my name is|call me)\s+([A-Za-z][A-Za-z'\-]{0,23})", 
 
 # ---------- database ----------
 
+
 def get_db():
     if "db" not in g:
         g.db = sqlite3.connect(DB_PATH)
@@ -38,8 +40,7 @@ def close_db(_exc):
 
 def init_db():
     with sqlite3.connect(DB_PATH) as db:
-        db.executescript(
-            """
+        db.executescript("""
             CREATE TABLE IF NOT EXISTS messages (
                 id         INTEGER PRIMARY KEY AUTOINCREMENT,
                 user_id    TEXT NOT NULL,
@@ -54,8 +55,7 @@ def init_db():
                 user_id TEXT PRIMARY KEY,
                 name    TEXT
             );
-            """
-        )
+            """)
 
 
 def now_iso():
@@ -73,6 +73,7 @@ def save_message(uid, char_id, sender, text):
 
 
 # ---------- characters ----------
+
 
 def load_characters():
     """Read characters/*.json on every call, so edits show up without a restart."""
@@ -95,6 +96,7 @@ def get_character(char_id):
 
 
 # ---------- reply engine ----------
+
 
 def normalize(text):
     return re.sub(r"[^\w\s']", " ", text.lower())
@@ -125,6 +127,7 @@ def pick_reply(character, text, user_name, last_bot_text):
 
 
 # ---------- routes ----------
+
 
 @app.before_request
 def ensure_user():
@@ -174,7 +177,9 @@ def api_chat(char_id):
     db = get_db()
     save_message(uid, char_id, "user", message)
 
-    profile = db.execute("SELECT name FROM profiles WHERE user_id = ?", (uid,)).fetchone()
+    profile = db.execute(
+        "SELECT name FROM profiles WHERE user_id = ?", (uid,)
+    ).fetchone()
     user_name = profile["name"] if profile else None
 
     match = NAME_RE.search(message)
@@ -203,7 +208,8 @@ def api_chat(char_id):
 def api_clear(char_id):
     get_character(char_id)
     get_db().execute(
-        "DELETE FROM messages WHERE user_id = ? AND character = ?", (session["uid"], char_id)
+        "DELETE FROM messages WHERE user_id = ? AND character = ?",
+        (session["uid"], char_id),
     )
     get_db().commit()
     return "", 204
