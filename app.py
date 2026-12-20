@@ -10,18 +10,12 @@ from datetime import datetime, timezone
 
 from flask import Flask, abort, g, jsonify, render_template, request, session
 
-try:  # optional: loads GEMINI_API_KEY from a .env file next to app.py
+try:  # optional: loads SECRET_KEY from a .env file next to app.py
     from dotenv import load_dotenv
 
     load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env"))
 except ImportError:
     pass
-
-try:
-    from google import genai
-    from google.genai import types
-except ImportError:  # Gemini is optional; characters fall back to their JSON replies
-    genai = types = None
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.path.join(BASE_DIR, "chat.db")
@@ -141,70 +135,6 @@ def pick_reply(character, text, user_name, last_bot_text):
     return random.choice(options).replace("{user}", name)
 
 
-# ---------- Gemini (optional, used by characters that have an "ai" block) ----------
-
-DEFAULT_GEMINI_MODEL = "gemini-3.5-flash"
-_gemini_client = None
-
-
-def get_gemini():
-    """Return a Gemini client, or None if the SDK or GEMINI_API_KEY is missing."""
-    global _gemini_client
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if genai is None or not api_key:
-        return None
-    if _gemini_client is None:
-        _gemini_client = genai.Client(api_key=api_key)
-    return _gemini_client
-
-
-def gemini_reply(character, uid, char_id, user_name):
-    """Ask Gemini for a reply in character. Returns None on any problem."""
-    ai = character.get("ai")
-    client = get_gemini()
-    if not ai or client is None:
-        return None
-
-    rows = (
-        get_db()
-        .execute(
-            "SELECT sender, text FROM messages WHERE user_id = ? AND character = ? ORDER BY id DESC LIMIT 12",
-            (uid, char_id),
-        )
-        .fetchall()[::-1]
-    )
-    while (
-        rows and rows[0]["sender"] == "bot"
-    ):  # the conversation must start with the user
-        rows = rows[1:]
-    if not rows:
-        return None
-
-    contents = [
-        types.Content(
-            role="user" if r["sender"] == "user" else "model",
-            parts=[types.Part(text=r["text"])],
-        )
-        for r in rows
-    ]
-    system = ai["system_instruction"]
-    if user_name:
-        system += f" The user's name is {user_name}."
-
-    try:
-        response = client.models.generate_content(
-            model=os.environ.get("GEMINI_MODEL")
-            or ai.get("model", DEFAULT_GEMINI_MODEL),
-            contents=contents,
-            config=types.GenerateContentConfig(system_instruction=system),
-        )
-        text = (response.text or "").strip()
-    except Exception as exc:  # network, quota, bad key, safety block...
-        app.logger.warning("Gemini request failed: %s", exc)
-        return None
-    return text[:1000] or None
-
-
 # ---------- routes ----------
 
 
@@ -271,24 +201,18 @@ def api_chat(char_id):
         )
         db.commit()
 
-    reply = gemini_reply(char, uid, char_id, user_name)
-    source = "gemini"
-    if reply is None:  # no AI configured, or the request failed: use the JSON script
-        source = "json"
-        if match:
-            reply = random.choice(char["name_replies"]).replace("{user}", user_name)
-        else:
-            last = db.execute(
-                "SELECT text FROM messages WHERE user_id = ? AND character = ? AND sender = 'bot' "
-                "ORDER BY id DESC LIMIT 1",
-                (uid, char_id),
-            ).fetchone()
-            reply = pick_reply(char, message, user_name, last["text"] if last else None)
+    if match:
+        reply = random.choice(char["name_replies"]).replace("{user}", user_name)
+    else:
+        last = db.execute(
+            "SELECT text FROM messages WHERE user_id = ? AND character = ? AND sender = 'bot' "
+            "ORDER BY id DESC LIMIT 1",
+            (uid, char_id),
+        ).fetchone()
+        reply = pick_reply(char, message, user_name, last["text"] if last else None)
 
     created = save_message(uid, char_id, "bot", reply)
-    return jsonify(
-        {"sender": "bot", "text": reply, "created_at": created, "source": source}
-    )
+    return jsonify({"sender": "bot", "text": reply, "created_at": created})
 
 
 @app.delete("/api/history/<char_id>")
