@@ -24,7 +24,7 @@ class Matcher:
                 self.rule_ids.append(i)
 
         self.vectorizer = TfidfVectorizer(
-            analyzer="char_wb", ngram_range=(3, 5), sublinear_tf=True
+            analyzer="char_wb", ngram_range=(2, 4), sublinear_tf=True
         )
         self.matrix = self.vectorizer.fit_transform(self.phrases)
 

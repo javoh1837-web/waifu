@@ -76,7 +76,13 @@
         "bad day",
         "stressed",
         "upset",
-        "anxious"
+        "anxious",
+        "feel down",
+        "feeling down",
+        "i feel down",
+        "i feel so down",
+        "i had a long day",
+        "i am exhausted"
       ],
       "replies": [
         "Oh no, {user}. Come here, virtual hug! Want to tell me what happened?",
