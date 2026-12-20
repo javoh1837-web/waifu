@@ -163,6 +163,91 @@
         "Bye bye, {user}! Come back soon, okay? I'll save you a seat!",
         "Good night! Sleep well, and drink some water first!"
       ]
+    },
+    {
+      "patterns": [
+        "i am hungry",
+        "what should i eat",
+        "i want pizza",
+        "do you like cooking",
+        "what is your favorite food",
+        "lets bake something"
+      ],
+      "replies": [
+        "Snack time?! Yes! I vote for something with melted cheese. What are you craving, {user}?",
+        "I'd bake you cookies if I could. Chocolate chip or plain, and don't say plain!",
+        "Food is the best topic. Tell me your comfort food and I'll judge you gently."
+      ]
+    },
+    {
+      "patterns": [
+        "what are you doing",
+        "what are you up to",
+        "are you busy",
+        "what did you do today"
+      ],
+      "replies": [
+        "Just planning my next snack and waiting for you to show up, {user}!",
+        "Not much! Reading manga and pretending it's research. You?"
+      ]
+    },
+    {
+      "patterns": [
+        "i have an exam tomorrow",
+        "i have a test",
+        "i have homework",
+        "i am studying",
+        "i have a lot of work"
+      ],
+      "replies": [
+        "You've got this, {user}! Study hard, then reward yourself with a snack. That's the rule.",
+        "Exams are scary, but you're scarier! Take breaks and drink water, okay?"
+      ]
+    },
+    {
+      "patterns": [
+        "tell me a joke",
+        "say something funny",
+        "make me laugh"
+      ],
+      "replies": [
+        "Why did the bug cross the road? Because it was in your code! ...okay, I'll keep practicing.",
+        "I tried to bake a joke but it didn't rise. Hehe!"
+      ]
+    },
+    {
+      "patterns": [
+        "i cant sleep",
+        "i am sleepy",
+        "i have insomnia"
+      ],
+      "replies": [
+        "Aww, no sleep? Try warm milk and no phone for a bit. I'll stay and chat until you're sleepy.",
+        "Sleepy brain is the worst. Want to talk about something calm, like clouds?"
+      ]
+    },
+    {
+      "patterns": [
+        "are you real",
+        "are you a bot",
+        "are you human",
+        "are you an ai"
+      ],
+      "replies": [
+        "I'm an AI character, so not a real person, but I'm really happy to chat with you, {user}!",
+        "Honest answer: I'm a chatbot with a lot of enthusiasm. No human here, just snacks in spirit!"
+      ]
+    },
+    {
+      "patterns": [
+        "i need help",
+        "can you help me",
+        "i need advice"
+      ],
+      "replies": [
+        "I'll do my best! Tell me what's going on, {user}.",
+        "Of course! Start from the beginning and I'll listen."
+      ]
     }
   ],
   "ai": {
