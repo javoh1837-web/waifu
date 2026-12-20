@@ -1,14 +1,15 @@
-"""Kotoba: a small Flask chat app with scripted (JSON) characters and SQLite history."""
+"""Kotoba: a small Flask chat app with scripted (JSON) characters and SQLAlchemy history."""
 
 import json
 import os
 import random
 import re
-import sqlite3
 import uuid
 from datetime import datetime, timezone
 
-from flask import Flask, abort, g, jsonify, render_template, request, session
+from flask import Flask, abort, jsonify, render_template, request, session
+from flask_sqlalchemy import SQLAlchemy
+from sqlalchemy import CheckConstraint, Index, delete, select
 
 try:  # optional: loads SECRET_KEY from a .env file next to app.py
     from dotenv import load_dotenv
@@ -25,59 +26,78 @@ app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY", "dev-only-change-me")
 app.permanent_session_lifetime = 60 * 60 * 24 * 365  # keep history for a year
 
+# Absolute path keeps using the same chat.db next to app.py (not instance/).
+app.config["SQLALCHEMY_DATABASE_URI"] = os.environ.get(
+    "DATABASE_URL", f"sqlite:///{DB_PATH}"
+)
+app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
+
+db = SQLAlchemy(app)
+
 NAME_RE = re.compile(
     r"\b(?:my name is|call me|mening ismim|ismim)\s+([A-Za-z][A-Za-z'\-]{0,23})", re.I
 )
 
 
-# ---------- database ----------
+# ---------- models ----------
 
 
-def get_db():
-    if "db" not in g:
-        g.db = sqlite3.connect(DB_PATH)
-        g.db.row_factory = sqlite3.Row
-    return g.db
+class Message(db.Model):
+    __tablename__ = "messages"
+    __table_args__ = (
+        CheckConstraint("sender IN ('user', 'bot')", name="ck_messages_sender"),
+        Index("idx_messages_thread", "user_id", "character", "id"),
+    )
+
+    id = db.Column(db.Integer, primary_key=True, autoincrement=True)
+    user_id = db.Column(db.Text, nullable=False)
+    character = db.Column(db.Text, nullable=False)
+    sender = db.Column(db.Text, nullable=False)
+    text = db.Column(db.Text, nullable=False)
+    created_at = db.Column(db.Text, nullable=False)
+
+    def to_dict(self):
+        return {
+            "sender": self.sender,
+            "text": self.text,
+            "created_at": self.created_at,
+        }
 
 
-@app.teardown_appcontext
-def close_db(_exc):
-    db = g.pop("db", None)
-    if db is not None:
-        db.close()
+class Profile(db.Model):
+    __tablename__ = "profiles"
+
+    user_id = db.Column(db.Text, primary_key=True)
+    name = db.Column(db.Text)
 
 
-def init_db():
-    with sqlite3.connect(DB_PATH) as db:
-        db.executescript("""
-            CREATE TABLE IF NOT EXISTS messages (
-                id         INTEGER PRIMARY KEY AUTOINCREMENT,
-                user_id    TEXT NOT NULL,
-                character  TEXT NOT NULL,
-                sender     TEXT NOT NULL CHECK (sender IN ('user', 'bot')),
-                text       TEXT NOT NULL,
-                created_at TEXT NOT NULL
-            );
-            CREATE INDEX IF NOT EXISTS idx_messages_thread
-                ON messages (user_id, character, id);
-            CREATE TABLE IF NOT EXISTS profiles (
-                user_id TEXT PRIMARY KEY,
-                name    TEXT
-            );
-            """)
+with app.app_context():
+    db.create_all()  # creates missing tables; existing chat.db data is kept
+
+
+# ---------- database helpers ----------
 
 
 def now_iso():
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
+def thread_query(uid, char_id):
+    return select(Message).where(Message.user_id == uid, Message.character == char_id)
+
+
 def save_message(uid, char_id, sender, text):
     created = now_iso()
-    get_db().execute(
-        "INSERT INTO messages (user_id, character, sender, text, created_at) VALUES (?, ?, ?, ?, ?)",
-        (uid, char_id, sender, text, created),
+    db.session.add(
+        Message(
+            user_id=uid,
+            character=char_id,
+            sender=sender,
+            text=text,
+            created_at=created,
+        )
     )
-    get_db().commit()
+    db.session.commit()
     return created
 
 
@@ -160,18 +180,12 @@ def api_characters():
 def api_history(char_id):
     char = get_character(char_id)
     uid = session["uid"]
-    db = get_db()
-    rows = db.execute(
-        "SELECT sender, text, created_at FROM messages WHERE user_id = ? AND character = ? ORDER BY id",
-        (uid, char_id),
-    ).fetchall()
+    query = thread_query(uid, char_id).order_by(Message.id)
+    rows = db.session.scalars(query).all()
     if not rows:  # first visit (or just cleared): she greets you
         save_message(uid, char_id, "bot", char["greeting"])
-        rows = db.execute(
-            "SELECT sender, text, created_at FROM messages WHERE user_id = ? AND character = ? ORDER BY id",
-            (uid, char_id),
-        ).fetchall()
-    return jsonify([dict(r) for r in rows])
+        rows = db.session.scalars(query).all()
+    return jsonify([m.to_dict() for m in rows])
 
 
 @app.post("/api/chat/<char_id>")
@@ -183,33 +197,34 @@ def api_chat(char_id):
     if not message or len(message) > 500:
         abort(400, description="Message must be 1 to 500 characters")
 
-    db = get_db()
     save_message(uid, char_id, "user", message)
 
-    profile = db.execute(
-        "SELECT name FROM profiles WHERE user_id = ?", (uid,)
-    ).fetchone()
-    user_name = profile["name"] if profile else None
+    profile = db.session.get(Profile, uid)
+    user_name = profile.name if profile else None
 
     match = NAME_RE.search(message)
     if match:
         user_name = match.group(1).capitalize()
-        db.execute(
-            "INSERT INTO profiles (user_id, name) VALUES (?, ?) "
-            "ON CONFLICT(user_id) DO UPDATE SET name = excluded.name",
-            (uid, user_name),
-        )
-        db.commit()
+        if profile:
+            profile.name = user_name
+        else:
+            db.session.add(Profile(user_id=uid, name=user_name))
+        db.session.commit()
 
     if match:
         reply = random.choice(char["name_replies"]).replace("{user}", user_name)
     else:
-        last = db.execute(
-            "SELECT text FROM messages WHERE user_id = ? AND character = ? AND sender = 'bot' "
-            "ORDER BY id DESC LIMIT 1",
-            (uid, char_id),
-        ).fetchone()
-        reply = pick_reply(char, message, user_name, last["text"] if last else None)
+        last_bot_text = db.session.scalar(
+            select(Message.text)
+            .where(
+                Message.user_id == uid,
+                Message.character == char_id,
+                Message.sender == "bot",
+            )
+            .order_by(Message.id.desc())
+            .limit(1)
+        )
+        reply = pick_reply(char, message, user_name, last_bot_text)
 
     created = save_message(uid, char_id, "bot", reply)
     return jsonify({"sender": "bot", "text": reply, "created_at": created})
@@ -218,11 +233,12 @@ def api_chat(char_id):
 @app.delete("/api/history/<char_id>")
 def api_clear(char_id):
     get_character(char_id)
-    get_db().execute(
-        "DELETE FROM messages WHERE user_id = ? AND character = ?",
-        (session["uid"], char_id),
+    db.session.execute(
+        delete(Message).where(
+            Message.user_id == session["uid"], Message.character == char_id
+        )
     )
-    get_db().commit()
+    db.session.commit()
     return "", 204
 
 
@@ -231,8 +247,6 @@ def api_clear(char_id):
 def json_error(err):
     return jsonify({"error": err.description}), err.code
 
-
-init_db()
 
 if __name__ == "__main__":
     app.run(debug=True)
