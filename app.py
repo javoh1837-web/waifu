@@ -73,6 +73,17 @@ class Profile(db.Model):
     name = db.Column(db.Text)
 
 
+class Unmatched(db.Model):
+    """Messages no rule matched well enough; review them with review.py."""
+
+    __tablename__ = "unmatched"
+
+    id = db.Column(db.Integer, primary_key=True, autoincrement=True)
+    character = db.Column(db.Text, nullable=False)
+    text = db.Column(db.Text, nullable=False)
+    created_at = db.Column(db.Text, nullable=False)
+
+
 with app.app_context():
     db.create_all()  # creates missing tables; existing chat.db data is kept
 
@@ -143,7 +154,8 @@ def pick_reply(character, text, user_name, last_bot_text):
         pool = character["fallback"]
     options = [r for r in pool if r != last_bot_text] or pool
     name = user_name or character.get("default_name", "friend")
-    return random.choice(options).replace("{user}", name)
+    reply = random.choice(options).replace("{user}", name)
+    return reply, bool(hits)
 
 
 # ---------- routes ----------
@@ -215,7 +227,12 @@ def api_chat(char_id):
             .order_by(Message.id.desc())
             .limit(1)
         )
-        reply = pick_reply(char, message, user_name, last_bot_text)
+        reply, matched = pick_reply(char, message, user_name, last_bot_text)
+        if not matched:  # remember it so we can teach her later (see review.py)
+            db.session.add(
+                Unmatched(character=char_id, text=message, created_at=now_iso())
+            )
+            db.session.commit()
 
     created = save_message(uid, char_id, "bot", reply)
     return jsonify({"sender": "bot", "text": reply, "created_at": created})
