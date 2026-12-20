@@ -8,7 +8,7 @@ word endings and Uzbek suffixes still match, with no stemming or language data.
 
 from sklearn.feature_extraction.text import TfidfVectorizer
 
-THRESHOLD = 0.35  # below this, nothing matched well enough -> use the fallback
+THRESHOLD = 0.55  # below this, nothing matched well enough -> use the fallback
 TIE_MARGIN = 0.02  # rules this close to the best score count as tied
 
 _cache = {}  # (character id, file mtime) -> Matcher
