@@ -11,6 +11,8 @@ from flask import Flask, abort, jsonify, render_template, request, session
 from flask_sqlalchemy import SQLAlchemy
 from sqlalchemy import CheckConstraint, Index, delete, select
 
+from matcher import best_rules
+
 try:  # optional: loads SECRET_KEY from a .env file next to app.py
     from dotenv import load_dotenv
 
@@ -110,9 +112,11 @@ def load_characters():
     for filename in sorted(os.listdir(CHAR_DIR)):
         if filename.endswith(".json"):
             char_id = filename[:-5]
-            with open(os.path.join(CHAR_DIR, filename), encoding="utf-8") as f:
+            path = os.path.join(CHAR_DIR, filename)
+            with open(path, encoding="utf-8") as f:
                 data = json.load(f)
             data["id"] = char_id
+            data["_mtime"] = os.path.getmtime(path)
             chars[char_id] = data
     return chars
 
@@ -131,25 +135,12 @@ def normalize(text):
     return re.sub(r"[^\w\s']", " ", text.lower())
 
 
-def score_rule(rule, text):
-    score = 0
-    for pattern in rule["patterns"]:
-        if re.search(r"\b" + re.escape(pattern.lower()) + r"\b", text):
-            score += len(pattern.split())  # longer phrases count for more
-    return score
-
-
 def pick_reply(character, text, user_name, last_bot_text):
-    norm = normalize(text)
-    best, best_score = [], 0
-    for rule in character["rules"]:
-        s = score_rule(rule, norm)
-        if s > best_score:
-            best, best_score = [rule], s
-        elif s == best_score and s > 0:
-            best.append(rule)
-
-    pool = random.choice(best)["replies"] if best else character["fallback"]
+    hits = best_rules(character, normalize(text))  # scikit-learn similarity match
+    if hits:
+        pool = character["rules"][random.choice(hits)]["replies"]
+    else:
+        pool = character["fallback"]
     options = [r for r in pool if r != last_bot_text] or pool
     name = user_name or character.get("default_name", "friend")
     return random.choice(options).replace("{user}", name)
