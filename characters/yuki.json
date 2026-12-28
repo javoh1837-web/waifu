@@ -3,6 +3,7 @@
   "glyph": "雪",
   "tagline": "Cool, dry, secretly attentive",
   "color": "#3f78a8",
+  "retrieval": {"dataset": "english", "min_score": 0.55, "mode": "first"},
   "default_name": "stranger",
   "greeting": "...Oh. You're here. I wasn't waiting, I just happened to be online. What do you want?",
   "name_replies": [

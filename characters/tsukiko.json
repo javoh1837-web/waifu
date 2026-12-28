@@ -3,6 +3,7 @@
   "glyph": "月",
   "tagline": "Gentle, bookish, awake at night",
   "color": "#7a5fc4",
+  "retrieval": {"dataset": "english", "min_score": 0.55, "mode": "first"},
   "default_name": "traveler",
   "greeting": "Good evening. I was reading by the window, and the moon looked lovely tonight. Please, stay and talk with me.",
   "name_replies": [

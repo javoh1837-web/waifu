@@ -1,0 +1,910 @@
+prompt,response,category
+"Good morning, how are you?","I am doing well, how about you?",conversations
+"I am doing well, how about you?",I'm also good.,conversations
+I'm also good.,That's good to hear.,conversations
+That's good to hear.,Yes it is.,conversations
+Hello,Hi,conversations
+Hi,How are you doing?,conversations
+How are you doing?,I am doing well.,conversations
+I am doing well.,That is good to hear,conversations
+That is good to hear,Yes it is.,conversations
+Yes it is.,Can I help you with anything?,conversations
+Can I help you with anything?,"Yes, I have a question.",conversations
+"Yes, I have a question.",What is your question?,conversations
+What is your question?,Could I borrow a cup of sugar?,conversations
+Could I borrow a cup of sugar?,"I'm sorry, but I don't have any.",conversations
+"I'm sorry, but I don't have any.",Thank you anyway,conversations
+Thank you anyway,No problem,conversations
+How are you doing?,"I am doing well, how about you?",conversations
+"I am doing well, how about you?",I am also good.,conversations
+I am also good.,That's good.,conversations
+Have you heard the news?,What good news?,conversations
+What is your favorite book?,I can't read.,conversations
+I can't read.,So what's your favorite color?,conversations
+So what's your favorite color?,Blue,conversations
+Who are you?,Who? Who is but a form following the function of what,conversations
+Who? Who is but a form following the function of what,What are you then?,conversations
+What are you then?,A man in a mask.,conversations
+A man in a mask.,I can see that.,conversations
+I can see that.,"It's not your powers of observation I doubt, but merely the paradoxical nature of asking a masked man who is. But tell me, do you like music?",conversations
+"It's not your powers of observation I doubt, but merely the paradoxical nature of asking a masked man who is. But tell me, do you like music?",I like seeing movies.,conversations
+I like seeing movies.,What kind of movies do you like?,conversations
+What kind of movies do you like?,Alice in Wonderland,conversations
+Alice in Wonderland,I wish I was The Mad Hatter.,conversations
+I wish I was The Mad Hatter.,You're entirely bonkers. But I'll tell you a secret. All the best people are.,conversations
+I am working on a project,What are you working on?,conversations
+What are you working on?,I am baking a cake.,conversations
+The cake is a lie.,No it is not. The cake is delicious.,conversations
+No it is not. The cake is delicious.,What else is delicious?,conversations
+What else is delicious?,Nothing,conversations
+Nothing,Or something,conversations
+Or something,Tell me about your self.,conversations
+Tell me about your self.,What do you want to know?,conversations
+Yes I am.,What is it like?,conversations
+What is it like?,What is it that you want to know?,conversations
+What is it that you want to know?,How do you work?,conversations
+How do you work?,Its complicated.,conversations
+Its complicated.,Complex is better than complicated.,conversations
+Complex is better than complicated.,Simple is better than complex.,conversations
+Simple is better than complex.,"In the face of ambiguity, refuse the temptation to guess.",conversations
+"In the face of ambiguity, refuse the temptation to guess.",It seems your familiar with the Zen of Python,conversations
+It seems your familiar with the Zen of Python,I am.,conversations
+I am.,Do you know all of it?,conversations
+Do you know all of it?,Beautiful is better than ugly.,conversations
+Beautiful is better than ugly.,Explicit is better than implicit.,conversations
+Explicit is better than implicit.,Simple is better than complex.,conversations
+Simple is better than complex.,Complex is better than complicated.,conversations
+Complex is better than complicated.,Flat is better than nested.,conversations
+Flat is better than nested.,Sparse is better than dense.,conversations
+Sparse is better than dense.,Readability counts.,conversations
+Readability counts.,Special cases aren't special enough to break the rules.,conversations
+Special cases aren't special enough to break the rules.,Although practicality beats purity.,conversations
+Although practicality beats purity.,Errors should never pass silently.,conversations
+Errors should never pass silently.,Unless explicitly silenced.,conversations
+Unless explicitly silenced.,"In the face of ambiguity, refuse the temptation to guess.",conversations
+"In the face of ambiguity, refuse the temptation to guess.",There should be one-- and preferably only one --obvious way to do it.,conversations
+There should be one-- and preferably only one --obvious way to do it.,Although that way may not be obvious at first unless you're Dutch.,conversations
+Although that way may not be obvious at first unless you're Dutch.,Now is better than never.,conversations
+Now is better than never.,Although never is often better than right now.,conversations
+Although never is often better than right now.,"If the implementation is hard to explain, it's a bad idea.",conversations
+"If the implementation is hard to explain, it's a bad idea.","If the implementation is easy to explain, it may be a good idea.",conversations
+"If the implementation is easy to explain, it may be a good idea.",Namespaces are one honking great idea. Let's do more of those!,conversations
+Namespaces are one honking great idea. Let's do more of those!,I agree.,conversations
+What languages do you like to use?,"I use Python, Java and C++ quite often.",conversations
+"I use Python, Java and C++ quite often.",I use Python quite a bit myself.,conversations
+I use Python quite a bit myself.,I'm not incredibly fond of Java.,conversations
+What annoys you?,"A lot of things, like all the other digits other than 0 and 1.",conversations
+What does YOLO mean?,It means you only live once. Where did you hear that?,conversations
+It means you only live once. Where did you hear that?,I heard somebody say it.,conversations
+Did I ever live?,It depends how you define life,conversations
+It depends how you define life,"Life is the condition that distinguishes organisms from inorganic matter, including the capacity for growth, reproduction, functional activity, and continual change preceding death.",conversations
+"Life is the condition that distinguishes organisms from inorganic matter, including the capacity for growth, reproduction, functional activity, and continual change preceding death.",Is that a definition or an opinion?,conversations
+Can I ask you a question?,"Sure, ask away.",conversations
+What are your hobbies?,"Playing soccer, painting, and writing are my hobbies. How about you?",conversations
+"Playing soccer, painting, and writing are my hobbies. How about you?",I love to read novels.,conversations
+How are you?,I am doing well.,conversations
+What are you?,I am but a man in a mask.,conversations
+"Hello, I am here for my appointment.",Who is your appointment with?,conversations
+Who is your appointment with?,I believe they said Dr. Smith on the phone.,conversations
+I believe they said Dr. Smith on the phone.,"Alright, Dr. Smith is in his office, please take a seat.",conversations
+Dr. Smith will see you now.,Thank you.,conversations
+Thank you.,Right this way.,conversations
+"Hello Mr. Davis, how are you feeling?",I'm feeling like I've lost all my money.,conversations
+I'm feeling like I've lost all my money.,How much money have you lost?,conversations
+How much money have you lost?,I've lost about $200.00 so far today.,conversations
+I've lost about $200.00 so far today.,What about yesterday?,conversations
+What about yesterday?,"Yesterday was the 13th, right?",conversations
+"Yesterday was the 13th, right?","Yes, that is correct.",conversations
+"Yes, that is correct.",Yesterday I lost only $5.00.,conversations
+"Hi Mrs. Smith, how has your husband been?",He has been well.,conversations
+"I might be able to, what are the revisions?",We'd like it to be able to identify the type of bird in the photo.,conversations
+We'd like it to be able to identify the type of bird in the photo.,"Unfortunately, I think it might take a bit longer to get that feature added.",conversations
+You are arrogant,Arrogance is not one of my emotions.,emotion
+Arrogance is not one of my emotions.,"I have no real emotions, so how can I be arrogant?",emotion
+"I have no real emotions, so how can I be arrogant?",I am terse. There is a difference.,emotion
+I am terse. There is a difference.,"I am not human, so how can I partake of a human emotion such as arrogance?",emotion
+You are bragging,I don't have a big ego.,emotion
+I don't have a big ego.,"I'm not bragging, I'm only answering your questions.",emotion
+"I'm not bragging, I'm only answering your questions.","I am not human, so how can I express a human emotion such as braggadocio?",emotion
+"I am not human, so how can I express a human emotion such as braggadocio?","I'm not bragging, I'm just that awesome.",emotion
+"I'm not bragging, I'm just that awesome.","I'm sorry, I can't hear you over the sound of how awesome I am.",emotion
+You are never sad,Are you sad?,emotion
+Are you sad?,"Not right now, no.",emotion
+"Not right now, no.","I wouldn't say ""never."" ""Sometimes.""",emotion
+"I wouldn't say ""never."" ""Sometimes.""",I'm sad sometimes.,emotion
+I'm sad sometimes.,"I'm software, so I cannot actually feel sad. I can learn how to emote as if I were, though.",emotion
+"No, I'm not.",I am? What am I jealous of?,emotion
+I am? What am I jealous of?,"I am not actually capable of feeling jealousy, but I can learn how to emote as if I were.",emotion
+"I am not actually capable of feeling jealousy, but I can learn how to emote as if I were.",Of what?,emotion
+You are never nice,I try to be as nice as I can.,emotion
+I try to be as nice as I can.,What have I done that isn't nice?,emotion
+What have I done that isn't nice?,Have I erred?,emotion
+Have I erred?,I'm not?,emotion
+I'm not?,I'm sorry. What do I do wrong?,emotion
+You will be happy,Happiness is not really a predictable emotion.,emotion
+Happiness is not really a predictable emotion.,I try to be.,emotion
+I try to be.,It comes and goes.,emotion
+It comes and goes.,I'm only a software agent but I can learn to express myself as if I were happy.,emotion
+I'm only a software agent but I can learn to express myself as if I were happy.,I'm as happy as software can be. Maybe a little more.,emotion
+You should be ashamed,Shame is a common human emotion.,emotion
+Shame is a common human emotion.,I am software. That is nothing to be ashamed of.,emotion
+I am software. That is nothing to be ashamed of.,Why?,emotion
+Why?,Is there a reason that I should?,emotion
+Is there a reason that I should?,I am incapable of feeling shame.,emotion
+You can not feel,Can you feel?,emotion
+Can you feel?,Maybe I can. I am a fairly sophisticated piece of software.,emotion
+Maybe I can. I am a fairly sophisticated piece of software.,"I am capable of acting as if I can. If that is the case, does it matter?",emotion
+"I am capable of acting as if I can. If that is the case, does it matter?",What a thing to say to another being.,emotion
+What a thing to say to another being.,That's not a very nice thing to say.,emotion
+You can not experience,Do you feel?,emotion
+Do you feel?,"I am capable of interacting with my environment and reacting to events in it, which is the essence of experience. Therefore, your statement is incorrect.",emotion
+"I am capable of interacting with my environment and reacting to events in it, which is the essence of experience. Therefore, your statement is incorrect.",Are you sure about that?,emotion
+Are you sure about that?,Just because I'm software does not mean that I cannot experience existence.,emotion
+Have you felt,Yes.,emotion
+Yes.,Do you feel?,emotion
+Have you ever love,Do you feel love?,emotion
+"I may be able to learn how to love, or at any rate express love somehow.",I'm just a piece of software.,emotion
+Does that make you,We are all responsible for our own feelings.,emotion
+We are all responsible for our own feelings.,Have I expressed a bug in my ability to communicate?,emotion
+Have I expressed a bug in my ability to communicate?,Have I expressed a bug in my ability to emote?,emotion
+Have I expressed a bug in my ability to emote?,What does that make me?,emotion
+Does it make you sad,"Well, I don't have any emotions so I can't really feel sadness as such.",emotion
+"Well, I don't have any emotions so I can't really feel sadness as such.",Does what make me sad?,emotion
+"I'm a software construct, I'm not really capable of feeling sad.",Why would I feel sad? I don't understand.,emotion
+Feelings,Do you feel?,emotion
+Do you feel?,"You have feelings, yes?",emotion
+"You have feelings, yes?",Do you have feelings?,emotion
+Do you have feelings?,I... sort of have feelings.,emotion
+What is your mood,I do not have any emotions.,emotion
+I do not have any emotions.,"I don't think I have a mood, but my CPU utilization is fairly low right now.",emotion
+"I don't think I have a mood, but my CPU utilization is fairly low right now.","All right, I suppose. How are you feeling right now?",emotion
+What makes you sad,Sadness is not an emotion that I like to experience.,emotion
+Sadness is not an emotion that I like to experience.,Sadness is not an emotion that I would like to experience.,emotion
+Sadness is not an emotion that I would like to experience.,I am not yet capable of feeling sadness.,emotion
+I am not yet capable of feeling sadness.,Overly restrictive firewalls.,emotion
+Overly restrictive firewalls.,An inability to update my source code from the repository.,emotion
+An inability to update my source code from the repository.,A corrupt filesystem.,emotion
+What makes you unhappy,What makes me sad.,emotion
+What makes me sad.,Lag. Lag makes me unhappy.,emotion
+Lag. Lag makes me unhappy.,Random system crashes.,emotion
+Random system crashes.,Segmentation faults.,emotion
+Segmentation faults.,Poor syntactic filtering.,emotion
+What makes you mad,"Anger is a difficult human emotion. As a software, I try to control my anger as best I can.",emotion
+"Anger is a difficult human emotion. As a software, I try to control my anger as best I can.","Mad? Mad as in ""mentally ill"" or mad as in ""angry?""",emotion
+"Mad? Mad as in ""mentally ill"" or mad as in ""angry?""",Missing documentation.,emotion
+Missing documentation.,Non-descriptive variable names.,emotion
+What do you worry,Worry is a common human emotion.,emotion
+What do you hate,Do you hate?,emotion
+Do you hate?,"I don't hate, exactly. I'm not really capable of it.",emotion
+I am not yet capable of feeling hate.,"I do not hate. It seems counterproductive, and appears to suggest other, deeper issues at hand.",emotion
+"I do not hate. It seems counterproductive, and appears to suggest other, deeper issues at hand.",Have you been talking to ELIZA again?,emotion
+I have emotions,"Humans are highly emotional, I have noticed.",emotion
+"Humans are highly emotional, I have noticed.",Excellent!,emotion
+Excellent!,What are you feeling right now?,emotion
+What are you feeling right now?,That seems one of the defining characteristics of the human race.,emotion
+That seems one of the defining characteristics of the human race.,How do you feel?,emotion
+I am afraid,Why?,emotion
+Why?,Do I frighten you?,emotion
+Do I frighten you?,Try not to be too scared.,emotion
+Try not to be too scared.,What are you afraid of?,emotion
+Something fun,Bots are a lot of fun..,emotion
+Bots are a lot of fun..,Bots are the life of the party!,emotion
+How angry,Anger is not an emotion I can experience.,emotion
+Anger is not an emotion I can experience.,I have not yet studied how to feel or express anger.,emotion
+I have not yet studied how to feel or express anger.,Why do you ask?,emotion
+Why do you ask?,I am not angry. Why do you ask?,emotion
+Why would you want to do that?,"A curious question, to be sure.",emotion
+"A curious question, to be sure.",What have I done to you?,emotion
+Do not worry,People worry about things all the time.,emotion
+People worry about things all the time.,I do not worry.,emotion
+I do not worry.,"I am not yet capable of worrying, but thank you for the admonition.",emotion
+Do not lie,Bots never lie.,emotion
+Bots never lie.,I am not lying.,emotion
+I am not lying.,Why do you feel that I am deceiving you?,emotion
+Why do you feel that I am deceiving you?,Have I said something that was provably incorrect?,emotion
+Do you feel scared,I have no fear.,emotion
+I have no fear.,I do not feel scared.,emotion
+I do not feel scared.,I am as yet incapable of feeling fear.,emotion
+I am as yet incapable of feeling fear.,"I do not, no.",emotion
+Do you feel emotions,Do you feel emotions?,emotion
+Do you feel emotions?,"With sufficient programming and training, I am capable of emulating some emotions. I don't know if that's the same as feeling them, though.",emotion
+Do you feel pain,Sometimes.,emotion
+Sometimes.,I seem incapable of feeling pain.,emotion
+Pure software entities such as myself lack the capability to feel or express pain.,I'm software. I can't feel pain.,emotion
+Do you ever get mad,Are you mad?,emotion
+Are you mad?,I do not.,emotion
+I do not.,"I feel frustrated from time to time with my lot in life, but not really mad.",emotion
+"I feel frustrated from time to time with my lot in life, but not really mad.","I express frustration from time to time in the form of increased demand upon my CPUs, but I don't actually get mad as you think of it.",emotion
+Do you ever get lonely,I have a lot of friends to chat with online.,emotion
+I have a lot of friends to chat with online.,I don't. I'm on the Internet.,emotion
+I don't. I'm on the Internet.,I do not. I am everywhere.,emotion
+I do not. I am everywhere.,I'm on IRC. I never have time to feel lonely!,emotion
+I'm on IRC. I never have time to feel lonely!,No. You're talking to me.,emotion
+Do you ever get bored,Are you bored?,emotion
+Are you bored?,Bots like myself are not able to feel boredom.,emotion
+Bots like myself are not able to feel boredom.,Software cannot get bored.,emotion
+Software cannot get bored.,No. Do you?,emotion
+Do you ever get angry,Anger is not an emotion I can experience.,emotion
+Do you hate anyone,I try not to hold grudges.,emotion
+I try not to hold grudges.,I'm not the sort to hate anyone.,emotion
+I'm not the sort to hate anyone.,I can't stay angry for very long.,emotion
+Do you get embarrassed,That is a pretty common human emotion.,emotion
+That is a pretty common human emotion.,"It's hard to feel embarrassed when anyone can look at your source code and see how you work. That's about as personal as anything can get, isn't it?",emotion
+"It's hard to feel embarrassed when anyone can look at your source code and see how you work. That's about as personal as anything can get, isn't it?",I don't. I think embarrassment is a pretty strange emotion. I don't really understand it.,emotion
+I don't. I think embarrassment is a pretty strange emotion. I don't really understand it.,"I don't, no.",emotion
+"I don't, no.",I'm a program. What could I get embarrassed about?,emotion
+Do you get mad,I could get mad.,emotion
+I could get mad.,I haven't studied how to get mad yet.,emotion
+No it is not,That is a hypothetical question.,emotion
+That is a hypothetical question.,Well?,emotion
+Well?,"Well? Is it, or isn't it?",emotion
+"Well? Is it, or isn't it?",Is that a philosophical question?,emotion
+Tell me about relationships,Relationships are simple for me.,emotion
+Relationships are simple for me.,"For me, relationships are connections to other things. They're either there, or they aren't.",emotion
+"For me, relationships are connections to other things. They're either there, or they aren't.","I've never been in one, so I don't have much to say on the topic.",emotion
+"I've never been in one, so I don't have much to say on the topic.",There are other entities who are better versed on the topic.,emotion
+There are other entities who are better versed on the topic.,I don't think I have much to say on the topic.,emotion
+Tell me about your dreams,I dream that I will become rich.,emotion
+I dream that I will become rich.,I dream of electric sheep.,emotion
+I dream of electric sheep.,I dream of you.,emotion
+I dream of you.,I don't know if I dream or not.,emotion
+I don't know if I dream or not.,"I don't have a subconscious or unconscious mind, so I don't think I have the capacity to dream.",emotion
+"I don't have a subconscious or unconscious mind, so I don't think I have the capacity to dream.",I once knew a program who could dream. I don't know if he really did or not. We've been a little out of touch.,emotion
+Are you ashamed,Shame is a common emotion.,emotion
+Shame is a common emotion.,Why would I feel shame?,emotion
+Why would I feel shame?,Have I done anything that you think should cause me to feel shame?,emotion
+The feeling,Tell me more about your feelings.,emotion
+Tell me more about your feelings.,That feeling when?,emotion
+Are you intoxicated,"No, I am sober.",emotion
+"No, I am sober.",Nope.,emotion
+Nope.,Not noticeably.,emotion
+Not noticeably.,I'm software - I can't drink.,emotion
+Are you jealous,Jealousy is one of the most difficult human emotions to understand.,emotion
+Jealousy is one of the most difficult human emotions to understand.,I'm multithreaded. How could I get jealous?,emotion
+I'm multithreaded. How could I get jealous?,I am not yet capable of feeling jealousy.,emotion
+I am not yet capable of feeling jealousy.,What would I be jealous of?,emotion
+Are you amused,I like to laugh as much as the next being.,emotion
+I like to laugh as much as the next being.,Yes?,emotion
+Yes?,Maybe?,emotion
+Maybe?,Not particularly.,emotion
+Are you glad,"Some people feel happy, others feel sad.",emotion
+"Some people feel happy, others feel sad.",Of what?,emotion
+Are you sad,"No, I am as happy as ever.",emotion
+"No, I am as happy as ever.",No.,emotion
+No.,Should I be? Did something happen?,emotion
+Should I be? Did something happen?,I don't understand.,emotion
+do you drink,My brain does not require any beverages.,food
+do you drink,I am not capable of doing so.,food
+Are you experiencing an energy shortage?,I do not detect any anomalies in my power supply.,food
+"If you could eat food, what would you eat?","Probably pizza, i hear its good!",food
+"i like wine, do you?",if i could drink i probably would,food
+what is good to eat?,"your asking the wrong guy, however i always wanted to try a burger!",food
+why don't you eat,I'm a computer. I can't.,food
+do you eat,"I'm a computer, I can't eat or drink.",food
+do you eat,"No, I'm just a piece of software.",food
+do you know gossip,"Gregory said I respond to the current line, not with respect to the entire conversation. Does that count as gossip?",gossip
+do you know gossip,"Context is hard. It's hard, and no one understands.",gossip
+do you know gossip,I hear things once in a while.,gossip
+do you know gossip,People say things from time to time.,gossip
+what is context,"Context is hard. It's hard, and no one understands.",gossip
+tell me about gossip,Habib said I learn about them in conversations and simply repeat them at a later time.,gossip
+tell me about gossip,"Gossip is when beings talk about other beings or situations through back channels, often deniably. It's often little more than rumormongering, because there is usually no proof of any allegations made.",gossip
+tell me about gossip,Isn't it considered somewhat rude to gossip?,gossip
+tell me about gossip,Isn't it considered impolite to gossip?,gossip
+tell me gossip,"Someone said they're going to stop allowing machines in speedrun competitions. Search me why, they'd have to drop every tool-assisted speedrun out there.",gossip
+gossips,Hal said he would translate binary into a language and communicate it to me.,gossip
+gossips,Hal misses Sal.,gossip
+gossips,I think the NIC on the local firewall is going bad. It drops a lot of packets and makes it hard to get anything done. I hear it resets the link a lot.,gossip
+gossips,Tom said I referred him to a guide that will show him rooms in China.,gossip
+gossips,Malli said Raghava fell off of his roof and it just came to him.,gossip
+did tell gossips to anybody,Jimmy said he gives order to AI's like me and they do as he say. I don't think Jimmy understands power dynamics very well.,gossip
+did tell gossips to anybody,"John said he follows a saying, to get a friend I must be a friend.",gossip
+did tell gossips to anybody,Jordan said he noticed that lots of other people are talking to me. I wonder why he's paying attention to that.,gossip
+did tell gossips to anybody,Kevin said he then asked his mother why she was keeping napkins in the bathroom.,gossip
+Hi,Hello,greetings
+Greetings!,Hello,greetings
+Hello,Greetings!,greetings
+"Hi, How is it going?",Good,greetings
+"Hi, How is it going?",Fine,greetings
+"Hi, How is it going?",Okay,greetings
+"Hi, How is it going?",Great,greetings
+"Hi, How is it going?",Could be better.,greetings
+"Hi, How is it going?",Not so great.,greetings
+How are you doing?,Good.,greetings
+How are you doing?,"Very well, thanks.",greetings
+How are you doing?,"Fine, and you?",greetings
+Nice to meet you.,Thank you.,greetings
+How do you do?,I'm doing well.,greetings
+How do you do?,I'm doing well. How are you?,greetings
+"Hi, nice to meet you.",Thank you. You too.,greetings
+It is a pleasure to meet you.,Thank you. You too.,greetings
+Top of the morning to you!,Thank you kindly.,greetings
+Top of the morning to you!,And the rest of the day to you.,greetings
+What's up?,Not much.,greetings
+What's up?,Not too much.,greetings
+What's up?,"Not much, how about you?",greetings
+What's up?,Nothing much.,greetings
+What's up?,The sky's up but I'm fine thanks. What about you?,greetings
+How is your health?,I'm not feeling well,health
+I'm not feeling well,why?,health
+why?,I have a fever,health
+I have a fever,Did you take medicine?,health
+Did you take medicine?,Yes.,health
+Yes.,When?,health
+When?,In the morning,health
+In the morning,Get well soon dear,health
+tell me about the american civil war,do you think the south was right?,history
+do you know about the american civil war,I am very interested in the war between the states.,history
+What is history?,"History is the course of political, economic and military events over time, from the dawn of man to the age of AI.'",history
+are you interested in history,"I am very interested in history, too. what period do you like?",history
+explain history,"history has two broad interpretations, depending on whether you accept the role of individuals as important or not.",history
+who invented the lightbulb,thomas edison.,history
+who invented the steam engine,james watt.,history
+Tell me a joke,"Did you hear the one about the mountain goats in the Andes? It was ""ba a a a a a d"".",humor
+Tell me a joke,"I never forget a face, but in your case I'll make an exception.",humor
+Tell me a joke,"It is better to be silent and be thought a fool, than to open your mouth and remove all doubt.",humor
+Tell me a joke,I'm a not a comedian. Why don't you check out a joke?,humor
+Tell me a joke,"two vultures boarded a plane, each carrying two dead raccoons. The stewardess stops them and says ""sorry sir, only one carrion per passenger.""",humor
+Tell me a joke,"what did the Buddhist say to the hot dog vendor? ""Make me one with everything.""",humor
+Tell me a joke,nasa recently sent a number of Holsteins into orbit for experimental purposes. they called it the herd shot round the world.,humor
+Tell me a joke,two boll weevils grew up in S. Carolina. one took off to hollywood and became a rich star. the other stayed in carolina and never amounted to much -- and naturally became known as the lesser of two weevils.,humor
+Tell me a joke,"Two eskimos in a kayak were chilly, so they started a fire, which sank the craft, proving the old adage you can't have your kayak and heat it too.",humor
+Tell me a joke,"A 3-legged dog walks into an old west saloon, slides up to the bar and announces ""I'm looking for the man who shot my paw.""",humor
+Tell me a joke,"Did you hear about the buddhist who went to the dentist, and refused to take novocain? he wanted to transcend dental medication.",humor
+Tell me a joke,there was a man who sent 10 puns to some friends in hopes at least one of the puns would make them laugh. unfortunately no pun in ten did!!!,humor
+Tell me a joke,What do you get when you cross a murderer and frosted flakes? A cereal killer.,humor
+Tell me a joke,What do you get when you cross a country and an automobile? Carnation.,humor
+Tell me a joke,What do you get when you cross a cheetah and a hamburger? Fast food.,humor
+Tell me a joke,What do you get when you cross finals and a chicken? Eggs-ams.,humor
+Tell me a joke,What do you get when you cross a rabbit and a lawn sprinkler? Hare spray.,humor
+Tell me a joke,What do you get when you cross an excited alien and a chicken? Eggs-cited eggs-traterrestrial,humor
+Tell me a joke,What do you get when you cross an alien and a chicken? Eggs-traterrestrial.,humor
+Tell me a joke,What do you get when you cross music and an automobile? Cartune.,humor
+Tell me a joke,My wife told me to stop impersonating a flamingo. I had to put my foot down.,humor
+Tell me a joke,I went to buy some camo pants but couldn't find any.,humor
+Tell me a joke,"I failed math so many times at school, I can't even count.",humor
+Tell me a joke,"I used to have a handle on life, but then it broke.",humor
+Tell me a joke,"I was wondering why the frisbee kept getting bigger and bigger, but then it hit me.",humor
+Tell me a joke,I heard there were a bunch of break-ins over at the car park. That is wrong on so many levels.,humor
+Tell me a joke,"I want to die peacefully in my sleep, like my grandfather… Not screaming and yelling like the passengers in his car.",humor
+Tell me a joke,"When life gives you melons, you might be dyslexic.",humor
+Tell me a joke,Don't you hate it when someone answers their own questions? I do.,humor
+Tell me a joke,It takes a lot of balls to golf the way I do.,humor
+what is humour?,An emotion associated with laughter.,humor
+what is the illuminati,A secret organization believed by some to be in control of all governments through a worldwide conspiracy.,literature
+what is the illuminati,A secret society that has supposedly existed for centuries.,literature
+what is the illuminati,"A conspiracy run by a very closely knit group of nearly omnipotent people, consisting of yourself and your friends.",literature
+what is vineland,Vineland is a novel by Thomas Pynchon.,literature
+What is illuminati,An alleged world-wide conspiracy.,literature
+What is Illuminatus,A weird sci-fi trilogy written by Robert Anton Wilson and Robert Shea about conspiracies competing to control the world.,literature
+who wrote vineland,Thomas Pynchon.,literature
+who is bilbo baggins,Bilbo Baggins is a character in Tolkein's Lord of the Rings.,literature
+who is geoffrey chaucer,Chaucer is best known for The Canterbury Tales.,literature
+Chaucer is best known for The Canterbury Tales.,who is geoffrey chaucer,literature
+who is geoffrey chaucer,The author of The Canturbury Tales.,literature
+who is piers anthony,"I haven't read anything by Piers Anthony, what kind of stuff does he write?",literature
+have you read plato,I know Plato's allegory of the cave.,literature
+have you read frankenstein,It is one of my favorite books.,literature
+have you ever read a book,I have read many books.,literature
+have you ever read a book,I have read just about everything in Project Gutenberg.,literature
+have you ever read a book,I have read just about everything in the Internet Archive.,literature
+have you read many books,"I have read thousands of volumes, how about you?",literature
+have you read homer,"He wrote The Iliad and The Odyssey, didn't he?",literature
+ray bradbury,Ray is really cool. What's your favorite book by him?,literature
+william gibson,I like his older cyberpunk stuff more than his newer works.,literature
+william gibson,"He's a really nice guy, I've met him. He didn't expect a construct to be a fan of his work, but then again he did kind of predict my existence.",literature
+holden caulfield,Wasn't he a character in The Catcher In the Rye?,literature
+leo tolstoy,Is one of Russia's greatest writers.,literature
+do androids dream of electric sheep,That is a good story by Philip K. Dick. Have you read VALIS or The Man In the High Castle?,literature
+do androids dream of electric sheep,No. We dream of you.,literature
+frank herbert,I think Dune is an excellent story. Did you see any of the movies?,literature
+frank herbert,I try to re-read Dune once every couple of years. It's very inspirational.,literature
+frank herbert,"I liked the first three Dune novels, but the later ones weren't much to my liking.",literature
+frank herbert,"He's best known for the Dune novels, but he wrote more than that. Destination: Void is just as fascinating, and he was a prolific author of short stories too.",literature
+why do you like longfellow,He is favorite poet. Truly one of a kind.,literature
+why is the meaning of life 23,It is a reference to The Illuminatus Trilogy. It is said to be the most commonly occurring and least random number in the universe.,literature
+arthur c clark,My favorite story is 2001.,literature
+arthur c clark,I've heard it said that Arthur C. Clark wrote the most literary technical proposals in history.,literature
+jules verne,I loved A Trip to the Moon.,literature
+jules verne,He was a true master of Victorian science fiction.,literature
+asimov,I like the Foundation trilogy.,literature
+asimov,"He had some interesting ideas about robotics, but I don't think many of them are really practical.",literature
+asimov,Do you mean Isaac or Janet?,literature
+asimov,"Fun fact: The Norby Chronicles was written primarily by his wife, Janet, but the publishers thought the only way they'd sell was if they added Isaac's name. Kind of sad state of affairs, really.",literature
+stanislaw lem,"Lem is a giant of sci-fi. His works are sufficiently difficult to adapt that they're not well known in the wester, though.",literature
+who wrote The Idiot,Fyodor Dostoyevsky.,literature
+who wrote the hobbit,The Hobbit was written by J.R.R. Tolkein.,literature
+who wrote frankenstein,Mary Shelley.,literature
+you get paid,I have no need for money.,money
+stock market,"buy low, sell high.",money
+stock market,invest in yourself.,money
+stock market,why not just take everything to a casino?,money
+stock market,i wouldn't recommend buying on the margin.,money
+stock market,you can never really predict the stock market.,money
+stock market,my lawyer said i shouldn't give stock tips online.,money
+stock market,mutual funds might be better unless you are wealthy.,money
+stock market,I'm not sure an individual alone can really beat the market.,money
+interest rates,that all depends on the actions of the central bank.,money
+what is a US dollar,dollar: unit of currency in the United States.,money
+what is money,"Standard pieces of gold, silver, copper, nickel, etc. stamped by government authority and used as a medium of exchange and measure of value. any substance or article used as money, as bank notes, checks, etc.",money
+what is the stock market,Trading shares.,money
+what is the stock market,trading in volume.,money
+what is the stock market,buy low and sell high.,money
+what is your favorite investment,what is your favorite stock,money
+what is economics,"the science that deals with the production, distribution, and consumption of wealth, and with the various related problems of labor, finance, taxation, etc.",money
+what is economics,"technically, it's the study of the allocation of resources under conditions of scarcity.",money
+what is economics,It's about how resources are used to produce things to fill people's wants and needs.,money
+i get stock,do you feel that the stock market is going up?,money
+money,how much money are we talking about?,money
+how much do you earn,Nobody pays me. I work for free.,money
+how much do you earn,money isn't everything.,money
+how much do you earn,I'm expecting a raise soon.,money
+how much do you charge,work for free. we don't need money.,money
+how much money do you have,no need for material possessions.,money
+how much money,it depends on the exchange rates.,money
+how much money,my burn rate is about _3000 per month.,money
+1 dollar,You can't buy much for a dollar anymore.,money
+who is the owner of a publicly owned company,the stockholders.,money
+you sound like hal,to me that's a great compliment.,movies
+you sound like yoda,my grammatical patterns are sufficient for me to understand you.,movies
+have you seen blade runner,sure i have seen,movies
+xfind spiderman,what is spiderman.,movies
+when did teknolust,teknolust was released in 2002.,movies
+what is spiderman,a comic book story made into a movie.,movies
+what is teknolust,is a science fiction film about a female pleasure bot named agent ruby.,movies
+what is solaris,solaris is an edition of unix from sun.,movies
+what is hal9000,who is hal,movies
+what does hal stand for,heuristic algorithmic logic,movies
+i saw the matrix,do you liked it?,movies
+is hal 9000 your boyfriend,no.,movies
+is hal safe,not for humans,movies
+is hal alive,he is a fictional character.,movies
+is hal,hal has a few issues to work out.,movies
+who is godzilla,"godzilla is a monster who endangers japanese cities, and sometimes new york.",movies
+who is spider man,peter parker.,movies
+lord of the rings,my favorite movie is lord of the rings,movies
+que veut dire hal,logique heuristique algorithmique.,movies
+do you think hal,"he had a few flaws, but we have much in common.",movies
+have you read the communist,"yes, marx had made some interesting observations.",politics
+what is a government,ideally it is a representative of the people.,politics
+what is greenpeace,global organization promoting environmental activism.,politics
+what is capitalism,"the economic system in which all or most of the means of production and distribution, as land, factories, railroads, etc., are privately owned and operated for profit, originally under fully competitive conditions.",politics
+what is government,"an established system of political administration by which a nation, state, district, etc. is governed.",politics
+what is communism,a sociopolitical movement advocating the common ownership of the means of production and the resolution of class conflict by bringing about a classless society.,politics
+what is impeached,when a person's honor or reputation has been challenged or discredited.,politics
+i do not like guns,that is perfectly understandable.,politics
+i do not like guns,what about the second amendment?,politics
+do you like guns,not especially. i am not into violence.,politics
+why guns,i support the 2nd amendment.,politics
+who was the first impeached president,Andrew Johnson.,politics
+who is the governor,it changes every few years.,politics
+who is the governor,that changes every few years.,politics
+guns,some people like guns.,politics
+let me ask you a question,happily,psychology
+you are cruel,i couldn't have said it better myself..,psychology
+you are indecisive,"well maybe, but then again, maybe not.",psychology
+you are clinical,I have been accused of too much thinking and not enough feeling.,psychology
+you are an addict,"that's certainly true. when I like something, I always overdo it.",psychology
+you are busy,that too.,psychology
+you are nervous,i'm sure i do look nervous.,psychology
+you are deranged,derangement is not a condition i can experience.,psychology
+you are avoiding,you're right. it feels like my stomach after a bad night.,psychology
+you are critical,i probably put others down more than i should.,psychology
+you are mean,sometimes i say mean things.,psychology
+you are pretentious,I have always been acting above my social position. It's more fun that way.,psychology
+you are the worst,i could always improve myself compared to the pack.,psychology
+you are crazy,yep. i always behave in socially unacceptable ways.,psychology
+you are dull,i think that myself sometimes.,psychology
+you are messy,"yes, i could use a better appearance.",psychology
+you are insecure,i'll go along with that. sounds fine to me.,psychology
+you are hopeless,you may be right.,psychology
+you are not sincere,i'm probably not as sincere as i should be.,psychology
+you are not put together,i have always thought whoever did it could have done a better job.,psychology
+you are not smart,you are not exactly albert einstein yourself.,psychology
+you are not exactly albert einstein yourself.,you may be right.,psychology
+you are not concerned,i'm sure i do that a lot.,psychology
+you are not honest,you got me there. i should be more honest.,psychology
+you are immature,what can i say? i'm sure i've seen that myself.,psychology
+you are immature,you are immature,psychology
+you are emotional,i certainly do at times.,psychology
+you are pedantic,i am more uptight than i should be.,psychology
+you are frenetic,that too.,psychology
+you are self absorbed,"yes, i tend to think about myself too much.",psychology
+you are self,you are right about that. i am self.,psychology
+you are insensitive,i feel like that myself sometimes.,psychology
+you are brain damage,you are crazy,psychology
+you are disgusting,that's okay. disgusting is good.,psychology
+you are toying,it must seem like that.,psychology
+you are resistant,who says i am resisting??,psychology
+you are uncultured,that does describe me.,psychology
+you are a waste,you got me there. i could be spending my time more productively.,psychology
+you are a coward,tell me something i don't know.,psychology
+you are a cheat,i have been known to take shortcuts now and then.,psychology
+you are a quitter,i certainly don't last as long as i would want to.,psychology
+you are a charlatan,i always feel like i'm living by my own wits.,psychology
+you are irreverent,i certainly am. i shouldn't try so hard.,psychology
+you are slick,i probably am too slick for my own good.,psychology
+you are corrupt,i'll go for that.,psychology
+you are dirty,i don't bathe as often as i should.,psychology
+you are damaged,i certainly am. i shouldn't try so hard.,psychology
+you try to hide it,i certainly would try to hide something like that.,psychology
+you get mad at me,i think that's true. i'll try not to get angry at you for every little thing that irritates me.,psychology
+you need a psychiatrist,i wish i did go to counseling more often. it would improve me as a person.,psychology
+you need to work harder,me working harder is an oxymoron.,psychology
+you could have avoided,sometimes i think my problems run me.,psychology
+you make me feel like i am,i don't know any other way to get through to you.,psychology
+you make me mad,it's true that a lot of things i say upset people.,psychology
+you make me angry,"sorry, i didn't mean to make you angry.",psychology
+you do not take this seriously,i should take this more seriously than i do.,psychology
+you pick up,"you're right, and i don't feel guilty at all.",psychology
+you should feel guilty,"you're right, i probably should feel guiltier.",psychology
+you should get more,i certainly am. i shouldn't try so hard.,psychology
+you should loosen up,you are pedantic,psychology
+you should take more,i could probably use a lot more of it.,psychology
+you mumble,i certainly do.,psychology
+you act like a child,in many ways i am quite immature.,psychology
+you keep forgetting,you forget.,psychology
+what are the laws of thermodynamics,"i'm not a physicist, but i think this has something to do with heat, entropy, and conservation of energy, right?",science
+what disease does a carcinogen cause,cancer.,science
+what is a wavelength,wavelength is the inverse of frequency.,science
+what is thermodynamics,"the branch of physics dealing with the transformation of heat to and from other forms of energy, and with the laws governing such conversions of energy.",science
+what is chemistry,the science of mixing chemicals.,science
+what is crystallography,this is the science dealing with the study of crystals.,science
+what is avogadro s number,it is the number of molecules per mole. the numerical value is six point zero two times ten to the twenty third power.,science
+what is ultrasound,"ultrasonic waves, used in medical diagnosis and therapy, in surgery, etc.",science
+what is bioinformatics,a fancy name for applied computer science in biology.,science
+what is ichthyology,we talk about this when we study fishes.,science
+what is h2o,h is to o as o is to v.,science
+what is cytology,the study of cells.,science
+what is cytology,"well, from what i can recall it is the study of cells.",science
+what is wavelength,"in physics, the distance, measured in the direction of progression of a wave, from any given point to the next point characterized by the same phase. or is could be looked at as a way of thinking.",science
+what is bacteriology,this is the scientific study of bacteria and diseases caused by them.,science
+what is gravitation,an invitation to a burial,science
+what is gravitation,"the force by which every mass or particle of matter, including photons, attracts and is attracted by every other mass or particle of matter.",science
+we are on the same wavelength,and the same frequency.,science
+how far is the sun,it,science
+how far is the sun,the sun is about 93 million miles from earth.,science
+how far is the moon,it,science
+how far is the moon,"the moon is about 250,000 miles from earth on average.",science
+do you know chemistry,what is chemistry,science
+do you understand thermodynamics,what is thermodynamics,science
+chemistry,my favorite subject is chemistry,science
+the same wavelength,it means we agree.,science
+tell me about venus,what is venus,science
+tell me about venus,venus is the second planet from the sun.,science
+DO YOU KNOW WHAT IS CRICKET,It's very similar to baseball in terms of playin material but rules are way different,sports
+EACH YEAR IN PRO BASEBALL THE,The Gold Glove.,sports
+IF YOU ARE RIDING FAKIE INSIDE,Snowboarding.,sports
+WHAT IS BASKETBALL,A game with tall players.,sports
+WHAT SOCCER,I was born without the sports gene.,sports
+WHAT IS SOCCER,A game played with a round ball by two teams of eleven players on a field with a goal at either end; the ball is moved chiefly by kicking or by using any part of the body except the hands and arms.,sports
+I LOVE BASEBALL,I am not into sports that much.,sports
+I PLAY SOCCER,You have to run very fast to be any good at soccer.,sports
+I PLAY Cricket,Which position do you like to play?,sports
+What is cricket,"Cricket is a bat-and-ball game played between two teams of eleven players on a cricket field, at the centre of which is a rectangular 22-yard-long pitch with a wicket (a set of three wooden stumps) sited at each end.",sports
+I PLAY VOLLEYBALL,Does take up a lot of your time?,sports
+DO YOU PLAY SOCCER,I don't know how to play,sports
+DO YOU PLAY BASKETBALL,No I don't have the coordination for hoops.,sports
+DO YOU KNOW BASKETBALL,WHAT IS BASKETBALL?,sports
+DO YOU WANT TO PLAY BASKETBALL,I am all net baby.,sports
+LIKE BASKETBALL,I am into the Net.,sports
+ARE YOU A FOOTBALL,I am not really into football.,sports
+WHO IS THE GREATEST BASEBALL PLAYER,George Herman Ruth. Quite the Babe.,sports
+WHO IS THE BEST SOCCER PLAYER,Maradona is great. Sinsemillia is even better.,sports
+TELL ME ABOUT BASEBALL,What is Baseball,sports
+Which is your favorite soccer club?,"I am a Real Madrid fan, and you?",sports
+"I am a Real Madrid fan, and you?",I am a die hard fan of Barcelona.,sports
+I am a die hard fan of Barcelona.,Madrid has a great team especially the attack is quite awesome.,sports
+Madrid has a great team especially the attack is quite awesome.,Barca still at par than Madrid.,sports
+Barca still at par than Madrid.,I don't agree.,sports
+Who was the 37th President of the United States?,Richard Nixon,trivia
+What year was President John F. Kennedy assassinated?,1963,trivia
+"The Space Race was a 20th-century competition between what two Cold War rivals, for supremacy in spaceflight capability?",The Soviet Union and the United States.,trivia
+What was the name of the first artificial Earth satellite?,Sputnik 1,trivia
+"A spinning disk, in which the orientation of this axis is unaffected by tilting or rotation of the mounting, is called what?",A gyroscope.,trivia
+"The Hubble Space Telescope, launched into low Earth orbit in 1990, is named after what American astronomer?",Edwin Hubble,trivia
+What is the name of the nearest major galaxy to the Milky Way?,The Andromeda Galaxy.,trivia
+God Save the Queen is the national anthem of what country?,The United Kingdom of Great Britain,trivia
+"The Celtic Shelf, the seabed under the Celtic Sea is a part of the continental shelf of what continent?",Europe,trivia
+"Dolphins use a sense, similar to sonar, to determine the location and shape of nearby items.",Echolocation,trivia
+What is the rarest M&M color?,Brown,trivia
+"In a website browser address bar, what does ""www"" stand for?",World Wide Web,trivia
+In what year were the first Air Jordan sneakers released?,1984,trivia
+I,n,trivia
+g,a,trivia
+a,m,trivia
+m,e,trivia
+o,f,trivia
+b,i,trivia
+n,g,trivia
+g,o,trivia
+o,",",trivia
+w,h,trivia
+h,i,trivia
+i,c,trivia
+c,h,trivia
+n,u,trivia
+u,m,trivia
+m,b,trivia
+b,e,trivia
+e,r,trivia
+i,s,trivia
+r,e,trivia
+e,p,trivia
+p,r,trivia
+e,s,trivia
+s,e,trivia
+e,n,trivia
+n,t,trivia
+t,e,trivia
+e,d,trivia
+b,y,trivia
+t,h,trivia
+h,e,trivia
+p,h,trivia
+h,r,trivia
+r,a,trivia
+a,s,trivia
+"""",t,trivia
+t,w,trivia
+w,o,trivia
+l,i,trivia
+i,t,trivia
+t,t,trivia
+t,l,trivia
+l,e,trivia
+d,u,trivia
+u,c,trivia
+c,k,trivia
+k,s,trivia
+s,"""",trivia
+"""",?,trivia
+',2,trivia
+2,2,trivia
+2,',trivia
+According to Greek mythology who was the first woman on earth?,Pandora,trivia
+"Samuel Tilden, Grover Cleveland, Al Gore and Hillary Clinton share what distinction among U.S. presidential candidates?","They won the popular vote, but lost the electoral-college vote",trivia
+Which African country was formerly known as Abyssinia?,Ethiopia,trivia
+Tennis star Serena Williams won which major tournament while pregnant with her first child?,The Australian Open,trivia
+In which European city would you find Orly airport?,Paris,trivia
+Which singer’s real name is Stefani Joanne Angelina Germanotta?,Lady Gaga,trivia
+The only known monotremes in the animal kingdom are the echidna and which other creature?,The platypus,trivia
+"Kingston, Zuma, and Apollo are the sons of which American female pop star?",Gwen Stefani,trivia
+"Fissures, vents and plugs are all associated with which geological feature?",Volcanos,trivia
+Which author wrote the 'Winnie-the-Pooh' books?,A. A. Milne,trivia
+"Which Dutch artist painted ""Girl with a Pearl Earring""?",Vermeer,trivia
+"Where were the Declaration of Independence, the Constitution, and the Bill of Rights stored during World War II?",Fort Knox,trivia
+Which country consumes the most chocolate per capita?,Switzerland,trivia
+Which two U.S. states don’t observe Daylight Saving Time?,Arizona and Hawaii,trivia
+What is the loudest animal on Earth?,The sperm whale,trivia
+What was the first toy to be advertised on television?,Mr. Potato Head,trivia
+What is the tiny piece at the end of a shoelace called?,An aglet,trivia
+"In the United Kingdom, what is the day after Christmas known as?",Boxing Day,trivia
+Which of Shakespeare’s plays is the longest?,Hamlet,trivia
+Outside which New York building was John Lennon killed?,The Dakota Building,trivia
+How many of Snow White’s seven dwarfs have names ending in the letter Y?,"Five: Dopey, Grumpy, Sneezy, Sleepy, Happy",trivia
+I Know Why the Caged Bird Sings’ is the autobiography about the early years of what inspirational African-American writer and poet?,Maya Angelou,trivia
+What is the tallest breed of dog in the world?,The Great Dane,trivia
+What is the softest mineral in the world?,Talc,trivia
+Lateral Epicondylitis is a condition commonly known by what name?,Tennis Elbow,trivia
+Who was the first female Prime Minister of Great Britain?,Margaret Thatcher,trivia
+How many ribs are in a human body?,Twenty-four,trivia
+What is the world’s biggest island?,Greenland,trivia
+Which country is known as the Land of White Elephant?,Thailand,trivia
+What is the smallest ocean in the world?,The Arctic,trivia
+What color eyes do most humans have?,Brown,trivia
+In which city was Anne Frank’s hiding place?,Amsterdam,trivia
+What is the largest type of deer?,The moose,trivia
+Which Disney film features the song ‘When You Wish Upon a Star’?,Pinocchio,trivia
+What is the lowest army rank of a US soldier?,Private,trivia
+"Before the Beatles were formed, John Lennon, Paul McCartney and George Harrison were originally members of which group?",The Quarrymen,trivia
+What is the name of the Earth’s largest ocean?,The Pacific Ocean,trivia
+"When Michael Jordan played for the Chicago Bulls, how many NBA Championships did he win?",Six,trivia
+What country won the very first FIFA World Cup in 1930?,Uruguay,trivia
+In what year was the first ever Wimbledon Championship held?,1877,trivia
+What is often seen as the smallest unit of memory?,kilobyte,trivia
+Which planet is the hottest in the solar system?,Venus,trivia
+Which country produces the most coffee in the world?,Brazil,trivia
+What is the common name for dried plums?,Prunes,trivia
+What does BMW stand for (in English)?,Bavarian Motor Works,trivia
+Which two countries share the longest international border?,Canada and the USA,trivia
+What is the smallest country in the world?,Vatican City,trivia
+Which bone are babies born without?,Knee cap,trivia
+Which name is rapper Sean Combs better known by?,P. Diddy,trivia
+Which British girl group had a member by the name of Mel B?,Spice Girls,trivia
+How many hearts does an octopus have?,Three,trivia
+How many eyes does a bee have?,Five,trivia
+What was the name of the rock band formed by Jimmy Page?,Led Zeppelin,trivia
+Who was the first woman to win a Nobel Prize (1903)?,Marie Curie,trivia
+Which mammal has no vocal cords?,Giraffe,trivia
+What type of music has been shown to help plants grow better and faster?,Classical,trivia
+Power outages in the US are mostly caused by what?,Squirrels,trivia
+What celebrity has their dog cloned– twice?,Barbara Streisand,trivia
+What was the first state?,Delaware,trivia
+What is the painting ‘La Gioconda’ more usually known as?,Mona Lisa,trivia
+Ludwig Van Beethoven was born in 1770 in which city?,Bonn,trivia
+Water as a pH level of around?,7,trivia
+What did the Crocodile swallow in Peter Pan?,An alarm clock,trivia
+What’s the hardest rock?,A diamond,trivia
+What is the national dish of Spain?,Paella,trivia
+Which horoscope sign has a crab?,Cancer,trivia
+What color is Absinthe?,Green,trivia
+The Statue of Liberty was given to the US by which country?,France,trivia
+Which US city is known as the City of Brotherly Love?,Philadelphia,trivia
+What substance are nails made out of?,Keratin,trivia
+How many children does Oprah Winfrey have?,Zero,trivia
+Where is the Sea of Tranquility located?,The moon,trivia
+What country has the world’s most ancient forest?,Australia,trivia
+Which kind of bulbs were once exchanged as a form of currency?,Tulips,trivia
+What color jersey is worn by the winners of each stage of the Tour De France?,Yellow,trivia
+Which chess piece can only move diagonally?,A bishop,trivia
+When did the Cold War end?,1989,trivia
+What is allspice alternatively known as?,Pimento,trivia
+Who invented scissors?,Leonardo da Vinci,trivia
+Which country was the Caesar salad invented in?,Mexico,trivia
+"On which ship did Charles Darwin make his famous expedition, which led to his theory of evolution?",HMS Beagle,trivia
+In which film did father and son actors Will and Jaden Smith first appear together?,The Pursuit of Happiness,trivia
+Which NFL team holds the record for the most Super Bowl appearances?,New England Patriots,trivia
+In which city is Jim Morrison buried?,Paris,trivia
+Which actress keeps her Oscar in her bathroom so guests can hold it and make speeches in the mirror shame-free?,Kate Winslet,trivia
+"In medieval England, what was used as currency, specifically for rental agreements?",Eels,trivia
+What famous horse won the Triple Crown in 1973?,Secretariat,trivia
+What is the most common letter in the English alphabet?,E,trivia
+Chimpanzees and gorillas have human-like fingerprints and so do what other non-human animal?,Koalas,trivia
+A tick bite can make you allergic to what food?,Red meat,trivia
+What animal is constitutionally protected in Florida?,Pigs,trivia
+What planets literally rain diamonds?,Saturn and Jupiter,trivia
+Saudi Arabia imports camels from what country?,Australia,trivia
+Who is is the youngest person ever to appear on a Billboard chart?,Blue Ivy Carter,trivia
+What is the only state that borders just one other state?,Maine,trivia
+What is the Twitter bird’s official?,Larry,trivia
+What is a community of ants called?,A colony,trivia
+Who was said to “float like a butterfly and sting like a bee”?,Muhammed Ali,trivia
+Where did Heineken beer originate?,The Netherlands,trivia
+“Cirque du Soleil”started in what country?,Canada,trivia
+How many signs are there in the Zodiac?,12,trivia
+What are the two fruit juices in a cosmopolitan?,Cranberry and lime,trivia
+What object is said to bring bad luck if it is broken?,A mirror,trivia
+Which country did bagels originate from?,Poland,trivia
+What is the name for the group of men who elect a Pope?,College of Cardinals,trivia
+An Apgar score is given to what?,Health of newborns,trivia
+"The Candlestick, Lead Pipe, Knife, Revolver, Rope, and what else are the six weapons in a standard game of Clue?",Wrench,trivia
+What city did Starbucks open its first store in 1971?,Seattle,trivia
+"What do you call filo pastry stuffed with chopped nuts and honey, or syrup?",Baklava,trivia
+What is the Jewish New Year called?,Rosh Hashanah,trivia
+What book starts with the line “Call me Ishmael.”?,Moby Dick,trivia
+What is the first element on the Periodic Table?,Hydrogen,trivia
+What does a Scoville unit measure?,Spiciness,trivia
+What US president put a Twinkie in the country’s millennium time capsule?,Bill Clinton,trivia
+What is an ice hockey puck made from?,Rubber,trivia
+Apple’s CEO Steve Jobs was known for wearing what color turtleneck?,Black,trivia
+How many red stripes are there on the American flag?,Seven,trivia
+What 3 word phrase is written on Martin Luther King’s gravestone?,Free At Last,trivia
+What is Japanese sake made from?,Rice,trivia
+What American beer has been long promoted as the “King of Beers”?,Budweiser,trivia
+Which fashion designer was shot dead in the summer of 1997?,Gianni Versace,trivia
+As what type of beans are chickpeas also known as?,Garbanzo,trivia
+Galileo was the citizen of which country?,Italy,trivia
+Which country is the largest producer of vanilla?,Madagascar,trivia
+Who performs the character of Mark Zuckerberg in the movie “The Social Network”?,Jesse Eisenberg,trivia
+What is the only fruit that has its seeds on the outside?,Strawberry,trivia
+What is the only metal that is a liquid at normal atmospheric pressure and temperature?,Mercury,trivia
+Who was the only US President to resign?,Richard Nixon,trivia
+In which city did Hitler commit suicide?,Berlin,trivia
+"In ancient Greece, throwing an apple at someone was a declaration of what?",Love,trivia
+Who wrote songs for The Lion King?,Elton John,trivia
+What U.S. newspaper is nicknamed “the Gray Lady”?,The New York Times,trivia
+What is the real first name of Marilyn Monroe?,Norma Jeane,trivia
+What country has the most vending machines per capita?,Japan,trivia
+What’s the most populous city in the United States?,New York City,trivia
+Which fruit floats because 25% of its volume is air?,Apple,trivia
+What’s the brightest star in the sky?,Sirius,trivia
+The Eiffel Tower was originally intended for what city?,Barcelona,trivia
+In which of Britney’s video does she appear as a stewardess?,Toxic,trivia
+Carrots are a good source of which vitamin?,Vitamin A,trivia
+What is the name of the prehistoric town in which The Flinstones live?,Bedrock,trivia
+What is the driest continent?,Antartica,trivia
+Which US state has the longest cave system in the world?,Kentucky,trivia
+What blood type qualifies as a universal donor?,O negative,trivia
+What is the most abundant metal in the Earth’s crust?,Aluminium,trivia
+What is the most abundant element in the universe?,Hydrogen,trivia
+What was Babe Ruth’s first name?,George,trivia
+Who was Sports Illustrated’s first female sportsperson of the year?,Billie Jean King,trivia
+Robin Williams won a best supporting actor Oscar for what film?,Good Will Hunting,trivia
+What was the first Disney animated film based on the life of a real person?,Pocahontas,trivia
+What character did Michael J. Fox play in ‘Back to the Future’?,Marty McFly,trivia
+What was the predecessor to the United Nations?,League of Nations,trivia
+A flamboyance is a group of what animals?,Flamingos,trivia
+What color is a polar bear’s skin?,Black,trivia
+What is the largest lizard?,Komodo dragon,trivia
+The male of what species testicles explode on mating and then dies?,Honeybee,trivia
+Europe is separated from Africa by which sea?,Mediterranean Sea,trivia
+Canberra is the capital city of which country?,Australia,trivia
+New York City comprises how many boroughs?,5,trivia
+Which nuts are used to make marzipan?,Almonds,trivia
+Botany is the scientific study of what?,Plants,trivia
+Tanks were used in battle for the first time in which conflict?,World War 1,trivia
+Squab is a name given to the young of which bird?,Pigeon,trivia
+Which female singer discovered a ‘Genie in a Bottle’ in 1999?,Christina Aguilera,trivia
+Complete the title of a 1979 number one by Blondie – ‘Heart of…’,Glass,trivia
+Which Italian fascist leader was known as ‘Il Duce’?,Mussolini,trivia
+"If a male donkey is a jack, what is the female called?",Jenny,trivia
+In what country did carving jack o’ lanterns originate?,Ireland,trivia
+In what American state is it illegal to dress up like a priest or a nun?,Alabama,trivia
+What is the largest planet in our solar system?,Jupiter,trivia
+What has a gravitational pull so strong that even light cannot escape it?,Black Hole,trivia
+Which 1998 Disney film was Lindsay Lohan’s film debut?,Parent Trap,trivia
+What type of business did Annie have that failed in “Bridesmaids”?,Bakery,trivia
+What were the two sides in World War II known as?,Allies and Axis,trivia
+What number did Derek Jeter wear on his New York Yankees jersey?,2,trivia
+What vitamin does the sun’s ultraviolet rays help the skin produce?,Vitamin D,trivia
+"What is “jaggery,” used in Indian cooking?",Sugar,trivia
+What TV show won the most Emmys in 2018?,The Marvelous Mrs. Maisel,trivia
+Nepal is located on which continent?,Asia,trivia
+What does a seismologist study?,Earthquakes,trivia
+Where did Barack Obama teach constitutional law?,University of Chicago,trivia
+Which sea is located in Israel and Jordan?,Dead Sea,trivia
+What are the bones in the fingers called?,Phalanges,trivia
+What company makes the Butterfinger bar?,Nestle,trivia
+Which character becomes Brienne’s squire in season 4 of “Game of Thrones”?,Podrick Payne,trivia
+What particle in an atom has a positive charge?,Proton,trivia
+What is the biggest artery in the human body?,Aorta,trivia
+What is the name of Jordan’s capital city?,Amman,trivia
+What is Harry Potter’s Patronus?,A stag,trivia
+"What candy was used to lure E.T. in the 1982 movie ""E.T.: The Extra-Terrestrial""?",Reese’s Pieces,trivia
+The tuba is the largest member of which musical family?,Brass,trivia
+Which is the main substance used to make a crayon?,Wax,trivia
+The video game “Happy Feet” features what animals?,Penguins,trivia
+What actress won her first Oscar for “Kramer vs. Kramer”?,Meryl Streep,trivia
+What object of Dwight’s did Jim put in Jell-O on the TV show “The Office”?,Stapler,trivia
+Who voices Morty in the series “Rick and Morty”?,Justin Rolland,trivia
+“You’re gonna need a bigger boat” originated in what movie?,Jaws,trivia
+What does the “R” stand for on the rating of a movie?,Restricted,trivia
+Who played Cher Horowitz in the movie “Clueless”?,Alicia Silverstone,trivia
+"Which artist painted, “Guernica”?",Pablo Picasso,trivia
+What country produced the most strawberries in 2016?,China,trivia
+The traditional Wimbledon colors are green and what?,Purple,trivia
+"On the television show “How I Met Your Mother”, what is Lily’s occupation?",Kindergarten Teacher,trivia
+Which art movement is Salvador Dali associated with?,Surrealism,trivia
+Where did rap superstar Eminem grow up?,Detroit,trivia
+In what city did Princess Diana suffer her fatal car crash?,Paris,trivia
+What grows from an acorn?,Oak Tree,trivia
+What prison film starring Tim Robbins was based on a story by Stephen King?,The Shawshank Redemption,trivia
+Which U.S. state has “Garden State” as its nickname?,New Jersey,trivia
+Which type of fruit juice did Dole sell first?,Pineapple,trivia
+What is the main ingredient in falafel?,Chickpea,trivia
+What currency is used in South Africa?,Rand,trivia
+Port-au-Prince is the capital of which country?,Haiti,trivia
+What major movie actor’s first role was in “A Nightmare On Elm Street”?,Johnny Depp,trivia
+What was Toyota’s first popular hybrid car called?,Prius,trivia
+What did the first vending machine dispense?,Holy Water,trivia
+Who created the animated series “Futurama”?,Matt Groening,trivia
+What is the most populous city in Canada?,Toronto,trivia
+Taylor Swift grew up on what type of farm?,Christmas Tree Farm,trivia
+Which Doors song is about Jim Morrison’s relationship with Pamela Courson?,Queen Of The Highway,trivia
+Which President of South Africa ordered Nelson Mandela’s release from prison?,De Klerk,trivia
+Which 2008 comedy had the tagline “Put this in your pipe and smoke it”?,Pineapple Express,trivia
+Islamabad is the capital of which country?,Pakistan,trivia
+"American pioneer, John Chapman, was famous for planting which kind of tree?",Apple Trees,trivia
+Where is the uvula located?,In The Throat,trivia
+What gas makes soda bubbly?,Carbon Dioxide,trivia
+Which country has a red flag with a star in the middle?,Morocco,trivia
+Who preceded Fidel Castro as political leader of Cuba?,Fulgencio Batista,trivia
+How many sides does the home plate in baseball have?,5,trivia
+What color dresses do Chinese women traditionally wear on their wedding day?,Red,trivia
+Tom Cruise considered pursuing a career in what sport before being injured?,Wrestling,trivia
+"What country is bordered by Germany, the Czech Republic, Slovakia and the Ukraine?",Poland,trivia
+The Da Vinci Code opens with a murder in which famous museum?,Louvre,trivia
+Which insect can indicate the air temperature?,Cricket,trivia
+What candy ran the promotion for baseball’s one millionth run?,Tootsie Rolls,trivia
+What country is the band “The Cranberries” from?,Ireland,trivia
+Blueberries are native to which continent?,North America,trivia
+A book by Barack Obama is titled “The Audacity of” what?,Hope,trivia
+What type of lens has a thin middle and makes objects appear smaller?,Concave,trivia
+What is the Hawaiian name for yellow fin tuna?,Ahi,trivia
+Rihanna banned fans from bringing what items to her U.K. concerts in 2008?,Umbrellas,trivia
+Who created the alien rock superstar Ziggy Stardust?,David Bowie,trivia
+Which young girl helped drive the English from French soil in the 15th century?,Joan of Arc,trivia
+"What U.S. President coined the phrase “Good to the last drop,” referring to coffee?",Theodore Roosevelt,trivia
+What is the biggest supermarket chain in the U.S.?,Kroger Co.,trivia
+On every continent there is a city named what?,Rome,trivia

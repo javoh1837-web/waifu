@@ -45,3 +45,26 @@ Hana can answer with the Gemini API. Characters with an `"ai"` block in their JS
 If the key is missing or a request fails, Hana falls back to her JSON replies, so the app never breaks.
 Keep `.env` out of Git (it is already in `.gitignore`). To change her personality, edit `ai.system_instruction` in `characters/hana.json`.
 To give another character Gemini, copy the `"ai"` block into their file.
+
+## Real dialogue dataset (retrieval)
+
+Hana, Yuki and Tsukiko can answer with lines from a real dialogue dataset, with no AI involved.
+`retrieval.py` compares the message with every prompt in `data/english.csv` (TF-IDF + cosine similarity) and replies with the
+response of the closest one. It only answers when the match is good: similarity at or above `min_score`, and the two sentences
+must share their real content words (so "i love you" no longer matches "i love baseball"). Otherwise the scripted JSON rules answer.
+
+Reply order for a character: Gemini (only if a key is set and the character has an `ai` block) -> dataset -> JSON rules -> fallback lines.
+Remove the `ai` block from a character to turn Gemini off for them.
+
+Configure it per character in its JSON file:
+
+    "retrieval": {"dataset": "english", "min_score": 0.55, "mode": "first"}
+
+- `dataset`: file name in `data/` without `.csv`
+- `min_score`: raise it (0.7) for fewer but safer dataset replies, lower it (0.45) for more
+- `mode`: `first` tries the dataset before the JSON rules; `fallback` uses the JSON rules first and the dataset only when no rule matches,
+  which keeps the character more in voice
+
+Use your own data: create `data/mydata.csv` with the columns `prompt,response` (UTF-8) and point `dataset` at it.
+`python scripts/build_dataset.py russian` builds other languages from the same corpus (there is none for Uzbek).
+The file is re-read automatically when it changes. Nilufar has no `retrieval` block, because the dataset is English.
