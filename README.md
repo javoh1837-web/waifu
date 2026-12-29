@@ -68,3 +68,17 @@ Configure it per character in its JSON file:
 Use your own data: create `data/mydata.csv` with the columns `prompt,response` (UTF-8) and point `dataset` at it.
 `python scripts/build_dataset.py russian` builds other languages from the same corpus (there is none for Uzbek).
 The file is re-read automatically when it changes. Nilufar has no `retrieval` block, because the dataset is English.
+
+## Messy messages
+
+`textnorm.py` cleans every message (and every rule pattern) before matching, so these all work:
+
+- case and punctuation: `HELLO!!`, `Hey...`
+- slang and short words: `hru`, `wyd`, `sup`, `thx`, `ty`, `gm`, `gn`, `idk`, `k`, `u`, `ur`, `luv`, `im`, `dont`
+- stretched words and laughs: `heyyyy`, `okayyy`, `hahahaha`
+- typos: `helo`, `thnaks` (a word is only corrected when a close match exists in the rules or dataset)
+- Uzbek apostrophes: `ko'raman`, `ko‘raman` and `koraman` are the same word
+
+Add your own shorthand in the `SLANG` table in `textnorm.py`. A character's `"lang"` (`"en"` by default, `"uz"` for Nilufar) picks the table.
+In `"first"` mode, a short message (4 words or fewer) that one of the character's rules understands is answered by that rule,
+so "hi", "ok" and "thx" stay in her voice. Longer or unknown messages go to the dataset.

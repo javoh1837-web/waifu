@@ -18,17 +18,18 @@ EXACT_ONLY = 0.95  # for messages made only of filler words ("how are you"): nea
 
 
 def content_words(text):
-    import re
+    return {w for w in text.split() if w not in ENGLISH_STOP_WORDS}
 
-    return {w for w in re.findall(TOKEN, text.lower()) if w not in ENGLISH_STOP_WORDS}
 
+import textnorm
 
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 _cache = {}
 
 
 class Index:
-    def __init__(self, path):
+    def __init__(self, path, lang):
+        self.lang = lang
         self.mtime = os.path.getmtime(path)
         self.prompts, self.responses = [], []
         with open(path, newline="", encoding="utf-8") as f:
@@ -39,33 +40,38 @@ class Index:
                 if prompt and response:
                     self.prompts.append(prompt)
                     self.responses.append(response)
-        self.words = [content_words(p) for p in self.prompts]
+        clean = [textnorm.normalize(p, lang) for p in self.prompts]
+        self.words = [content_words(p) for p in clean]
         self.vectorizer = TfidfVectorizer(
             ngram_range=(1, 2), sublinear_tf=True, token_pattern=TOKEN
         )
-        self.matrix = self.vectorizer.fit_transform(self.prompts)
+        self.matrix = self.vectorizer.fit_transform(clean)
+        self.vocab = {w for w in self.vectorizer.vocabulary_ if " " not in w}
 
 
-def get_index(dataset):
+def get_index(dataset, lang="en"):
     """Load data/<dataset>.csv once; rebuild automatically when the file changes."""
     if TfidfVectorizer is None:
         return None
     path = os.path.join(DATA_DIR, f"{dataset}.csv")
     if not os.path.isfile(path):
         return None
-    cached = _cache.get(dataset)
+    cached = _cache.get((dataset, lang))
     if cached is None or cached.mtime != os.path.getmtime(path):
-        cached = _cache[dataset] = Index(path)
+        cached = _cache[(dataset, lang)] = Index(path, lang)
     return cached
 
 
-def best_reply(dataset, text, min_score=0.55, avoid=None):
+def best_reply(dataset, text, min_score=0.55, avoid=None, lang="en"):
     """Return the response of the closest dataset prompt, or None if nothing is similar enough."""
-    index = get_index(dataset)
-    if index is None or not text.strip():
+    index = get_index(dataset, lang)
+    if index is None:
         return None
-    scores = linear_kernel(index.vectorizer.transform([text]), index.matrix).ravel()
-    query_words = content_words(text)
+    query = textnorm.fix_typos(textnorm.normalize(text, lang), index.vocab)
+    if not query:
+        return None
+    scores = linear_kernel(index.vectorizer.transform([query]), index.matrix).ravel()
+    query_words = content_words(query)
 
     def acceptable(i):
         if scores[i] < min_score:

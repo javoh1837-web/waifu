@@ -102,17 +102,13 @@ We'd like it to be able to identify the type of bird in the photo.,"Unfortunatel
 You are arrogant,Arrogance is not one of my emotions.,emotion
 Arrogance is not one of my emotions.,"I have no real emotions, so how can I be arrogant?",emotion
 "I have no real emotions, so how can I be arrogant?",I am terse. There is a difference.,emotion
-I am terse. There is a difference.,"I am not human, so how can I partake of a human emotion such as arrogance?",emotion
 You are bragging,I don't have a big ego.,emotion
 I don't have a big ego.,"I'm not bragging, I'm only answering your questions.",emotion
-"I'm not bragging, I'm only answering your questions.","I am not human, so how can I express a human emotion such as braggadocio?",emotion
-"I am not human, so how can I express a human emotion such as braggadocio?","I'm not bragging, I'm just that awesome.",emotion
 "I'm not bragging, I'm just that awesome.","I'm sorry, I can't hear you over the sound of how awesome I am.",emotion
 You are never sad,Are you sad?,emotion
 Are you sad?,"Not right now, no.",emotion
 "Not right now, no.","I wouldn't say ""never."" ""Sometimes.""",emotion
 "I wouldn't say ""never."" ""Sometimes.""",I'm sad sometimes.,emotion
-I'm sad sometimes.,"I'm software, so I cannot actually feel sad. I can learn how to emote as if I were, though.",emotion
 "No, I'm not.",I am? What am I jealous of?,emotion
 I am? What am I jealous of?,"I am not actually capable of feeling jealousy, but I can learn how to emote as if I were.",emotion
 "I am not actually capable of feeling jealousy, but I can learn how to emote as if I were.",Of what?,emotion
@@ -124,33 +120,24 @@ I'm not?,I'm sorry. What do I do wrong?,emotion
 You will be happy,Happiness is not really a predictable emotion.,emotion
 Happiness is not really a predictable emotion.,I try to be.,emotion
 I try to be.,It comes and goes.,emotion
-It comes and goes.,I'm only a software agent but I can learn to express myself as if I were happy.,emotion
-I'm only a software agent but I can learn to express myself as if I were happy.,I'm as happy as software can be. Maybe a little more.,emotion
 You should be ashamed,Shame is a common human emotion.,emotion
-Shame is a common human emotion.,I am software. That is nothing to be ashamed of.,emotion
-I am software. That is nothing to be ashamed of.,Why?,emotion
 Why?,Is there a reason that I should?,emotion
 Is there a reason that I should?,I am incapable of feeling shame.,emotion
 You can not feel,Can you feel?,emotion
-Can you feel?,Maybe I can. I am a fairly sophisticated piece of software.,emotion
-Maybe I can. I am a fairly sophisticated piece of software.,"I am capable of acting as if I can. If that is the case, does it matter?",emotion
 "I am capable of acting as if I can. If that is the case, does it matter?",What a thing to say to another being.,emotion
 What a thing to say to another being.,That's not a very nice thing to say.,emotion
 You can not experience,Do you feel?,emotion
 Do you feel?,"I am capable of interacting with my environment and reacting to events in it, which is the essence of experience. Therefore, your statement is incorrect.",emotion
 "I am capable of interacting with my environment and reacting to events in it, which is the essence of experience. Therefore, your statement is incorrect.",Are you sure about that?,emotion
-Are you sure about that?,Just because I'm software does not mean that I cannot experience existence.,emotion
 Have you felt,Yes.,emotion
 Yes.,Do you feel?,emotion
 Have you ever love,Do you feel love?,emotion
-"I may be able to learn how to love, or at any rate express love somehow.",I'm just a piece of software.,emotion
 Does that make you,We are all responsible for our own feelings.,emotion
 We are all responsible for our own feelings.,Have I expressed a bug in my ability to communicate?,emotion
 Have I expressed a bug in my ability to communicate?,Have I expressed a bug in my ability to emote?,emotion
 Have I expressed a bug in my ability to emote?,What does that make me?,emotion
 Does it make you sad,"Well, I don't have any emotions so I can't really feel sadness as such.",emotion
 "Well, I don't have any emotions so I can't really feel sadness as such.",Does what make me sad?,emotion
-"I'm a software construct, I'm not really capable of feeling sad.",Why would I feel sad? I don't understand.,emotion
 Feelings,Do you feel?,emotion
 Do you feel?,"You have feelings, yes?",emotion
 "You have feelings, yes?",Do you have feelings?,emotion
@@ -169,8 +156,6 @@ What makes me sad.,Lag. Lag makes me unhappy.,emotion
 Lag. Lag makes me unhappy.,Random system crashes.,emotion
 Random system crashes.,Segmentation faults.,emotion
 Segmentation faults.,Poor syntactic filtering.,emotion
-What makes you mad,"Anger is a difficult human emotion. As a software, I try to control my anger as best I can.",emotion
-"Anger is a difficult human emotion. As a software, I try to control my anger as best I can.","Mad? Mad as in ""mentally ill"" or mad as in ""angry?""",emotion
 "Mad? Mad as in ""mentally ill"" or mad as in ""angry?""",Missing documentation.,emotion
 Missing documentation.,Non-descriptive variable names.,emotion
 What do you worry,Worry is a common human emotion.,emotion
@@ -210,7 +195,6 @@ Do you feel emotions,Do you feel emotions?,emotion
 Do you feel emotions?,"With sufficient programming and training, I am capable of emulating some emotions. I don't know if that's the same as feeling them, though.",emotion
 Do you feel pain,Sometimes.,emotion
 Sometimes.,I seem incapable of feeling pain.,emotion
-Pure software entities such as myself lack the capability to feel or express pain.,I'm software. I can't feel pain.,emotion
 Do you ever get mad,Are you mad?,emotion
 Are you mad?,I do not.,emotion
 I do not.,"I feel frustrated from time to time with my lot in life, but not really mad.",emotion
@@ -222,8 +206,6 @@ I do not. I am everywhere.,I'm on IRC. I never have time to feel lonely!,emotion
 I'm on IRC. I never have time to feel lonely!,No. You're talking to me.,emotion
 Do you ever get bored,Are you bored?,emotion
 Are you bored?,Bots like myself are not able to feel boredom.,emotion
-Bots like myself are not able to feel boredom.,Software cannot get bored.,emotion
-Software cannot get bored.,No. Do you?,emotion
 Do you ever get angry,Anger is not an emotion I can experience.,emotion
 Do you hate anyone,I try not to hold grudges.,emotion
 I try not to hold grudges.,I'm not the sort to hate anyone.,emotion
@@ -258,7 +240,6 @@ Tell me more about your feelings.,That feeling when?,emotion
 Are you intoxicated,"No, I am sober.",emotion
 "No, I am sober.",Nope.,emotion
 Nope.,Not noticeably.,emotion
-Not noticeably.,I'm software - I can't drink.,emotion
 Are you jealous,Jealousy is one of the most difficult human emotions to understand.,emotion
 Jealousy is one of the most difficult human emotions to understand.,I'm multithreaded. How could I get jealous?,emotion
 I'm multithreaded. How could I get jealous?,I am not yet capable of feeling jealousy.,emotion
@@ -281,7 +262,6 @@ Are you experiencing an energy shortage?,I do not detect any anomalies in my pow
 what is good to eat?,"your asking the wrong guy, however i always wanted to try a burger!",food
 why don't you eat,I'm a computer. I can't.,food
 do you eat,"I'm a computer, I can't eat or drink.",food
-do you eat,"No, I'm just a piece of software.",food
 do you know gossip,"Gregory said I respond to the current line, not with respect to the entire conversation. Does that count as gossip?",gossip
 do you know gossip,"Context is hard. It's hard, and no one understands.",gossip
 do you know gossip,I hear things once in a while.,gossip
@@ -610,58 +590,6 @@ God Save the Queen is the national anthem of what country?,The United Kingdom of
 What is the rarest M&M color?,Brown,trivia
 "In a website browser address bar, what does ""www"" stand for?",World Wide Web,trivia
 In what year were the first Air Jordan sneakers released?,1984,trivia
-I,n,trivia
-g,a,trivia
-a,m,trivia
-m,e,trivia
-o,f,trivia
-b,i,trivia
-n,g,trivia
-g,o,trivia
-o,",",trivia
-w,h,trivia
-h,i,trivia
-i,c,trivia
-c,h,trivia
-n,u,trivia
-u,m,trivia
-m,b,trivia
-b,e,trivia
-e,r,trivia
-i,s,trivia
-r,e,trivia
-e,p,trivia
-p,r,trivia
-e,s,trivia
-s,e,trivia
-e,n,trivia
-n,t,trivia
-t,e,trivia
-e,d,trivia
-b,y,trivia
-t,h,trivia
-h,e,trivia
-p,h,trivia
-h,r,trivia
-r,a,trivia
-a,s,trivia
-"""",t,trivia
-t,w,trivia
-w,o,trivia
-l,i,trivia
-i,t,trivia
-t,t,trivia
-t,l,trivia
-l,e,trivia
-d,u,trivia
-u,c,trivia
-c,k,trivia
-k,s,trivia
-s,"""",trivia
-"""",?,trivia
-',2,trivia
-2,2,trivia
-2,',trivia
 According to Greek mythology who was the first woman on earth?,Pandora,trivia
 "Samuel Tilden, Grover Cleveland, Al Gore and Hillary Clinton share what distinction among U.S. presidential candidates?","They won the popular vote, but lost the electoral-college vote",trivia
 Which African country was formerly known as Abyssinia?,Ethiopia,trivia
@@ -723,7 +651,6 @@ What celebrity has their dog cloned– twice?,Barbara Streisand,trivia
 What was the first state?,Delaware,trivia
 What is the painting ‘La Gioconda’ more usually known as?,Mona Lisa,trivia
 Ludwig Van Beethoven was born in 1770 in which city?,Bonn,trivia
-Water as a pH level of around?,7,trivia
 What did the Crocodile swallow in Peter Pan?,An alarm clock,trivia
 What’s the hardest rock?,A diamond,trivia
 What is the national dish of Spain?,Paella,trivia
@@ -749,7 +676,6 @@ In which city is Jim Morrison buried?,Paris,trivia
 Which actress keeps her Oscar in her bathroom so guests can hold it and make speeches in the mirror shame-free?,Kate Winslet,trivia
 "In medieval England, what was used as currency, specifically for rental agreements?",Eels,trivia
 What famous horse won the Triple Crown in 1973?,Secretariat,trivia
-What is the most common letter in the English alphabet?,E,trivia
 Chimpanzees and gorillas have human-like fingerprints and so do what other non-human animal?,Koalas,trivia
 A tick bite can make you allergic to what food?,Red meat,trivia
 What animal is constitutionally protected in Florida?,Pigs,trivia
@@ -820,7 +746,6 @@ What is the largest lizard?,Komodo dragon,trivia
 The male of what species testicles explode on mating and then dies?,Honeybee,trivia
 Europe is separated from Africa by which sea?,Mediterranean Sea,trivia
 Canberra is the capital city of which country?,Australia,trivia
-New York City comprises how many boroughs?,5,trivia
 Which nuts are used to make marzipan?,Almonds,trivia
 Botany is the scientific study of what?,Plants,trivia
 Tanks were used in battle for the first time in which conflict?,World War 1,trivia
@@ -836,7 +761,6 @@ What has a gravitational pull so strong that even light cannot escape it?,Black 
 Which 1998 Disney film was Lindsay Lohan’s film debut?,Parent Trap,trivia
 What type of business did Annie have that failed in “Bridesmaids”?,Bakery,trivia
 What were the two sides in World War II known as?,Allies and Axis,trivia
-What number did Derek Jeter wear on his New York Yankees jersey?,2,trivia
 What vitamin does the sun’s ultraviolet rays help the skin produce?,Vitamin D,trivia
 "What is “jaggery,” used in Indian cooking?",Sugar,trivia
 What TV show won the most Emmys in 2018?,The Marvelous Mrs. Maisel,trivia
@@ -890,7 +814,6 @@ Where is the uvula located?,In The Throat,trivia
 What gas makes soda bubbly?,Carbon Dioxide,trivia
 Which country has a red flag with a star in the middle?,Morocco,trivia
 Who preceded Fidel Castro as political leader of Cuba?,Fulgencio Batista,trivia
-How many sides does the home plate in baseball have?,5,trivia
 What color dresses do Chinese women traditionally wear on their wedding day?,Red,trivia
 Tom Cruise considered pursuing a career in what sport before being injured?,Wrestling,trivia
 "What country is bordered by Germany, the Czech Republic, Slovakia and the Ukraine?",Poland,trivia

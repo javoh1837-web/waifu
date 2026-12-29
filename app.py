@@ -11,6 +11,7 @@ from datetime import datetime, timezone
 from flask import Flask, abort, g, jsonify, render_template, request, session
 
 import retrieval
+import textnorm
 
 try:  # optional: loads GEMINI_API_KEY from a .env file next to app.py
     from dotenv import load_dotenv
@@ -115,26 +116,26 @@ def get_character(char_id):
 # ---------- reply engine ----------
 
 
-def normalize(text):
-    return re.sub(r"[^\w\s']", " ", text.lower())
-
-
-def score_rule(rule, text):
-    score = 0
-    for pattern in rule["patterns"]:
-        if re.search(r"\b" + re.escape(pattern.lower()) + r"\b", text):
-            score += len(pattern.split())  # longer phrases count for more
-    return score
-
-
 def pick_reply(character, text, user_name, last_bot_text, use_fallback=True):
-    norm = normalize(text)
+    lang = character.get("lang", "en")
+    # patterns go through the same cleanup as the message, so "what's up" and "whats up" are one pattern
+    rules = [
+        (rule, [textnorm.normalize(p, lang) for p in rule["patterns"]])
+        for rule in character["rules"]
+    ]
+    vocab = {w for _, patterns in rules for p in patterns for w in p.split()}
+    norm = textnorm.fix_typos(textnorm.normalize(text, lang), vocab)
+
     best, best_score = [], 0
-    for rule in character["rules"]:
-        s = score_rule(rule, norm)
-        if s > best_score:
-            best, best_score = [rule], s
-        elif s == best_score and s > 0:
+    for rule, patterns in rules:
+        score = sum(
+            len(p.split())
+            for p in patterns
+            if p and re.search(r"\b" + re.escape(p) + r"\b", norm)
+        )
+        if score > best_score:
+            best, best_score = [rule], score
+        elif score == best_score and score > 0:
             best.append(rule)
 
     if best:
@@ -296,9 +297,20 @@ def api_chat(char_id):
         ):  # introductions ("my name is ...") keep the character's own voice
             return None
         return retrieval.best_reply(
-            cfg["dataset"], message, cfg.get("min_score", 0.55), avoid=last_bot
+            cfg["dataset"],
+            message,
+            cfg.get("min_score", 0.55),
+            avoid=last_bot,
+            lang=char.get("lang", "en"),
         )
 
+    if reply is None and dataset_first and not match:
+        # short messages ("hi", "ok", "thx", "how are you") are answered in the character's own voice when a rule knows them
+        if len(message.split()) <= 4:
+            reply, source = (
+                pick_reply(char, message, user_name, last_bot, use_fallback=False),
+                "json",
+            )
     if reply is None and dataset_first:
         reply, source = from_dataset(), "dataset"
     if reply is None:

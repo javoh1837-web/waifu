@@ -19,7 +19,8 @@ import yaml
 SELF_REF = re.compile(
     r"chatterbot|\bi am (just )?(a|an) (robot|bot|computer|program|machine|artificial)|"
     r"\bas a (robot|bot|computer|program)\b|\bmy (software|programming|code)\b|\bi was (made|created|programmed)\b|"
-    r"artificial (mind|intelligence|brain)|\bmy (programmers?|creators?)\b|```|"
+    r"artificial (mind|intelligence|brain)|\bmy (programmers?|creators?)\b|```|\bsoftware\b|cannot actually|"
+    r"\bi (do not|don't|cannot|can't) have (feelings|a body|emotions)|\bnot (a )?human\b|"
     r"\b(robots?|hardware|programmed|electricity|circuits?|processor|algorithms?)\b",
     re.I,
 )
@@ -48,7 +49,7 @@ def main(language):
         for convo in doc.get("conversations", []):
             for prompt, response in zip(convo, convo[1:]):
                 prompt, response = clean(prompt), clean(response)
-                if not prompt or not response or len(response) > MAX_LEN:
+                if len(prompt) < 2 or len(response) < 2 or len(response) > MAX_LEN:
                     continue
                 if SELF_REF.search(prompt) or SELF_REF.search(response):
                     continue

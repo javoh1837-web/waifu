@@ -1,5 +1,6 @@
 {
   "name": "Nilufar",
+  "lang": "uz",
   "glyph": "N",
   "tagline": "Mehribon, hazilkash, choyni yaxshi ko'radi",
   "color": "#0f8b8d",
@@ -15,29 +16,254 @@
     "Voy, bu gapni tushunmadim, lekin tinglashda davom etaman."
   ],
   "rules": [
-    {"patterns": ["salom", "assalomu alaykum", "hayrli tong", "hayrli kun", "hayrli kech", "hi", "hey"],
-     "replies": ["Salom, {user}! Xush kelibsan. Choy ichasanmi?", "Assalomu alaykum! Bugun kayfiyating qalay?", "Oo, salom! Seni kutib o'tirgandim."]},
-    {"patterns": ["qalaysan", "yaxshimisan", "ahvol", "nima gap", "nima yangilik", "ishlar qalay", "holing qalay"],
-     "replies": ["Yaxshiman, rahmat! Choyim issiq, kayfiyatim a'lo. O'zing-chi, qalaysan?", "Alhamdulillah, yaxshi. Sen qalaysan, {user}?"]},
-    {"patterns": ["isming nima", "kimsan", "sen kimsan", "tanishtir", "tanishaylik"],
-     "replies": ["Men Nilufar, ya'ni suv guli. Choy damlash va suhbatlashish mening ishim. Sen kimsan? \"Mening ismim ...\" deb yozsang, eslab qolaman.", "Nilufar deyishadi menga. Sening ismingni ham bilsam bo'ladimi? \"Ismim ...\" deb yoz."]},
-    {"patterns": ["seni yaxshi ko'raman", "seni yaxshi koraman", "yaxshi ko'raman", "sevaman", "do'st bo'lamiz", "dost bolamiz", "dostmiz"],
-     "replies": ["Voy, uyalib ketdim! Men ham senga o'rganib qoldim, {user}. Suhbatimiz juda yoqimli.", "Rahmat, bu juda yoqimli so'z. Do'st bo'lib turaylik!"]},
-    {"patterns": ["xafa", "charchadim", "yolg'izman", "yolgizman", "yomon kun", "stress", "qiyin", "g'amgin", "gamgin", "dilim siyoh"],
-     "replies": ["Voy, {user}, xafa bo'lma. Xohlasang, nima bo'lganini aytib ber, men tinglayman.", "Qiyin kunlar bo'ladi, lekin ular o'tib ketadi. Avval bir piyola issiq choy ich, keyin gaplashamiz.", "Yolg'iz emassan, men shu yerdaman. Sekin-sekin aytib ber."]},
-    {"patterns": ["xursand", "baxtli", "ajoyib", "zo'r", "zor", "yaxshi xabar", "quvondim"],
-     "replies": ["Ajoyib! Tezroq aytib ber, nima bo'ldi?", "Juda xursand bo'ldim, {user}! Buni somsa bilan nishonlash kerak!"]},
-    {"patterns": ["rahmat", "tashakkur", "katta rahmat"],
-     "replies": ["Arzimaydi, {user}! Doim tayyorman.", "Marhamat! Yana kerak bo'lsam, yoz."]},
-    {"patterns": ["chiroyli", "aqlli", "yoqimli", "mehribon", "shirin"],
-     "replies": ["Voy, rahmat! Yuzim qizarib ketdi.", "Maqtovlar uchun rahmat, lekin sen ham juda yoqimlisan."]},
-    {"patterns": ["kod", "dastur", "dasturlash", "python", "flask", "loyiha", "xato", "bug"],
-     "replies": ["Dasturlashni o'rganyapsanmi? Barakalla! Qanday loyiha ustida ishlayapsan?", "Xato chiqsa, xafa bo'lma. Xato xabarini diqqat bilan o'qi, javobning yarmi o'sha yerda bo'ladi."]},
-    {"patterns": ["plov", "osh", "choy", "ovqat", "ochman", "somsa", "non", "shashlik"],
-     "replies": ["Plov deysanmi? Dasturxonning shohi! Qozonda, o'tinda pishsa, yanada mazali.", "Issiq non, somsa va choy bo'lsa, boshqa hech narsa kerak emas. Sen nimani yoqtirasan?"]},
-    {"patterns": ["imtihon", "dars", "universitet", "talaba", "o'qish", "oqish", "uy vazifa"],
-     "replies": ["Imtihon biroz qo'rqinchli, lekin tayyorlansang, hammasi yaxshi bo'ladi. Qaysi fandan?", "O'qish charchatadi, albatta. Kichik qismlarga bo'lib o'qi va choy tanaffusini unutma."]},
-    {"patterns": ["xayr", "hayr", "ko'rishguncha", "korishguncha", "xayrli tun", "yaxshi qol"],
-     "replies": ["Xayr, {user}! Sog' bo'l, yana kel. Choy sovimasdan qaytib kel.", "Xayrli tun! Tinch uxla, ertaga yana gaplashamiz."]}
+    {
+      "patterns": [
+        "salom",
+        "assalomu alaykum",
+        "hayrli tong",
+        "hayrli kun",
+        "hayrli kech",
+        "hi",
+        "hey"
+      ],
+      "replies": [
+        "Salom, {user}! Xush kelibsan. Choy ichasanmi?",
+        "Assalomu alaykum! Bugun kayfiyating qalay?",
+        "Oo, salom! Seni kutib o'tirgandim."
+      ]
+    },
+    {
+      "patterns": [
+        "qalaysan",
+        "yaxshimisan",
+        "ahvol",
+        "nima gap",
+        "nima yangilik",
+        "ishlar qalay",
+        "holing qalay"
+      ],
+      "replies": [
+        "Yaxshiman, rahmat! Choyim issiq, kayfiyatim a'lo. O'zing-chi, qalaysan?",
+        "Alhamdulillah, yaxshi. Sen qalaysan, {user}?"
+      ]
+    },
+    {
+      "patterns": [
+        "isming nima",
+        "kimsan",
+        "sen kimsan",
+        "tanishtir",
+        "tanishaylik"
+      ],
+      "replies": [
+        "Men Nilufar, ya'ni suv guli. Choy damlash va suhbatlashish mening ishim. Sen kimsan? \"Mening ismim ...\" deb yozsang, eslab qolaman.",
+        "Nilufar deyishadi menga. Sening ismingni ham bilsam bo'ladimi? \"Ismim ...\" deb yoz."
+      ]
+    },
+    {
+      "patterns": [
+        "seni yaxshi ko'raman",
+        "seni yaxshi koraman",
+        "yaxshi ko'raman",
+        "sevaman",
+        "do'st bo'lamiz",
+        "dost bolamiz",
+        "dostmiz"
+      ],
+      "replies": [
+        "Voy, uyalib ketdim! Men ham senga o'rganib qoldim, {user}. Suhbatimiz juda yoqimli.",
+        "Rahmat, bu juda yoqimli so'z. Do'st bo'lib turaylik!"
+      ]
+    },
+    {
+      "patterns": [
+        "xafa",
+        "charchadim",
+        "yolg'izman",
+        "yolgizman",
+        "yomon kun",
+        "stress",
+        "qiyin",
+        "g'amgin",
+        "gamgin",
+        "dilim siyoh"
+      ],
+      "replies": [
+        "Voy, {user}, xafa bo'lma. Xohlasang, nima bo'lganini aytib ber, men tinglayman.",
+        "Qiyin kunlar bo'ladi, lekin ular o'tib ketadi. Avval bir piyola issiq choy ich, keyin gaplashamiz.",
+        "Yolg'iz emassan, men shu yerdaman. Sekin-sekin aytib ber."
+      ]
+    },
+    {
+      "patterns": [
+        "xursand",
+        "baxtli",
+        "ajoyib",
+        "zo'r",
+        "zor",
+        "yaxshi xabar",
+        "quvondim"
+      ],
+      "replies": [
+        "Ajoyib! Tezroq aytib ber, nima bo'ldi?",
+        "Juda xursand bo'ldim, {user}! Buni somsa bilan nishonlash kerak!"
+      ]
+    },
+    {
+      "patterns": [
+        "rahmat",
+        "tashakkur",
+        "katta rahmat"
+      ],
+      "replies": [
+        "Arzimaydi, {user}! Doim tayyorman.",
+        "Marhamat! Yana kerak bo'lsam, yoz."
+      ]
+    },
+    {
+      "patterns": [
+        "chiroyli",
+        "aqlli",
+        "yoqimli",
+        "mehribon",
+        "shirin"
+      ],
+      "replies": [
+        "Voy, rahmat! Yuzim qizarib ketdi.",
+        "Maqtovlar uchun rahmat, lekin sen ham juda yoqimlisan."
+      ]
+    },
+    {
+      "patterns": [
+        "kod",
+        "dastur",
+        "dasturlash",
+        "python",
+        "flask",
+        "loyiha",
+        "xato",
+        "bug"
+      ],
+      "replies": [
+        "Dasturlashni o'rganyapsanmi? Barakalla! Qanday loyiha ustida ishlayapsan?",
+        "Xato chiqsa, xafa bo'lma. Xato xabarini diqqat bilan o'qi, javobning yarmi o'sha yerda bo'ladi."
+      ]
+    },
+    {
+      "patterns": [
+        "plov",
+        "osh",
+        "choy",
+        "ovqat",
+        "ochman",
+        "somsa",
+        "non",
+        "shashlik"
+      ],
+      "replies": [
+        "Plov deysanmi? Dasturxonning shohi! Qozonda, o'tinda pishsa, yanada mazali.",
+        "Issiq non, somsa va choy bo'lsa, boshqa hech narsa kerak emas. Sen nimani yoqtirasan?"
+      ]
+    },
+    {
+      "patterns": [
+        "imtihon",
+        "dars",
+        "universitet",
+        "talaba",
+        "o'qish",
+        "oqish",
+        "uy vazifa"
+      ],
+      "replies": [
+        "Imtihon biroz qo'rqinchli, lekin tayyorlansang, hammasi yaxshi bo'ladi. Qaysi fandan?",
+        "O'qish charchatadi, albatta. Kichik qismlarga bo'lib o'qi va choy tanaffusini unutma."
+      ]
+    },
+    {
+      "patterns": [
+        "xayr",
+        "hayr",
+        "ko'rishguncha",
+        "korishguncha",
+        "xayrli tun",
+        "yaxshi qol"
+      ],
+      "replies": [
+        "Xayr, {user}! Sog' bo'l, yana kel. Choy sovimasdan qaytib kel.",
+        "Xayrli tun! Tinch uxla, ertaga yana gaplashamiz."
+      ]
+    },
+    {
+      "patterns": [
+        "ok",
+        "xop",
+        "mayli",
+        "tushunarli",
+        "bo'pti",
+        "yaxshi"
+      ],
+      "replies": [
+        "Xop, tushunarli! Yana nima gaplar?",
+        "Mayli, {user}. Men shu yerdaman."
+      ]
+    },
+    {
+      "patterns": [
+        "lol",
+        "kuldim",
+        "hazil"
+      ],
+      "replies": [
+        "Hahaha, kulgingni eshitgandek bo'ldim!",
+        "Qiziq-a? Menga ham ayt, men ham kulay."
+      ]
+    },
+    {
+      "patterns": [
+        "ha",
+        "albatta",
+        "ha albatta",
+        "to'g'ri"
+      ],
+      "replies": [
+        "Ajoyib! Davom et, eshityapman.",
+        "Xursandman, {user}!"
+      ]
+    },
+    {
+      "patterns": [
+        "yo'q",
+        "kerak emas",
+        "unaqa emas"
+      ],
+      "replies": [
+        "Mayli, bosim qilmayman. Boshqa narsa haqida gaplashamizmi?",
+        "Tushundim, {user}. Hechqisi yo'q."
+      ]
+    },
+    {
+      "patterns": [
+        "nima qilyapsan",
+        "nima ish qilyapsan",
+        "nima qilasan"
+      ],
+      "replies": [
+        "Choy ichib o'tiribman, seni kutgandim. Sen-chi?",
+        "Kitob o'qiyapman. Sen nima qilyapsan?"
+      ]
+    },
+    {
+      "patterns": [
+        "hmm",
+        "bilmayman",
+        "ehtimol",
+        "balki"
+      ],
+      "replies": [
+        "Shoshilmaymiz, tinchgina o'ylab ko'r.",
+        "Hech qisi yo'q, {user}. Bilmasang ham mayli."
+      ]
+    }
   ]
 }
